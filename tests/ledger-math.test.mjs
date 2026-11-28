@@ -67,6 +67,16 @@ test('none VAT mode yields zero VAT and preserves untaxed delivery', () => {
   );
 });
 
+test('validation errors and negative formatMoney values are handled cleanly', () => {
+  assert.throws(() => divRoundHalfUp(-1, 10), RangeError);
+  assert.throws(() => divRoundHalfUp(10, 0), RangeError);
+  assert.throws(() => calculateLedgerTotals({ items: 'bad' }), TypeError);
+  assert.throws(() => calculateLedgerTotals({ items: [{ qty: -1, unitCents: 100 }] }), RangeError);
+  assert.throws(() => calculateLedgerTotals({ items: [], vatMode: 'unknown' }), RangeError);
+  assert.throws(() => formatMoney(12.5, 'USD'), RangeError);
+  assert.equal(formatMoney(-2500, 'USD'), '-25.00 USD');
+});
+
 test('CSS component rules use tokens rather than hard-coded hex values', async () => {
   for (const cssFile of ['layout.css', 'controls.css', 'specimen.css', 'video-showcase.css']) {
     const css = await fs.readFile(path.join(SITE_DIR, 'css', cssFile), 'utf8');

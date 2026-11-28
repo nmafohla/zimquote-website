@@ -1,6 +1,6 @@
 # ZimQuote Public Website (`zimquote.hakili.online`) — Project Rules
 
-Public product website, interactive Sovereign Ledger A4 preview, and store compliance pages (`/privacy`, `/terms`) for **ZimQuote** (`co.zw.hakili.zimquote`).
+Public product website, Superhuman-inspired waitlist & 3-step video showcase, and store compliance pages (`/privacy`, `/terms`) for **ZimQuote** (`co.zw.hakili.zimquote`).
 
 ## 1. Architecture & Skill Alignment
 

@@ -131,26 +131,10 @@
   margin-top: var(--space-md);
 }
 
-/* 4-Tile Compact Bento */
-.bento-grid {
-  display: grid;
-  grid-template-columns: minmax(0, 1fr);
-  gap: var(--space-md);
-}
-
-@media (min-width: 48rem) {
-  .bento-grid {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-  }
-}
-
 @media (min-width: 64rem) {
   .demo-grid {
     grid-template-columns: minmax(0, 0.82fr) minmax(0, 1.18fr);
     gap: var(--space-xl);
-  }
-  .bento-grid {
-    grid-template-columns: repeat(4, minmax(0, 1fr));
   }
 }
 

@@ -43,8 +43,7 @@
     background-color var(--dur-press) var(--ease-spring),
     border-color var(--dur-press) var(--ease-spring);
 }
-.btn:active,
-.seg-btn:active {
+.btn:active {
   transform: scale(0.96);
 }
 .btn--primary {
@@ -146,10 +145,6 @@
   line-height: 1.15;
   font-weight: 600;
   white-space: nowrap;
-}
-.status-chip--sent {
-  background-color: var(--color-sent-bg);
-  color: var(--color-sent-ink);
 }
 .status-chip--paid {
   background-color: var(--color-success-bg);
@@ -264,13 +259,16 @@
   box-shadow: var(--shadow-3);
   padding: var(--space-xs) var(--space-md) calc(var(--space-lg) + env(safe-area-inset-bottom, 0px));
   transform: translateY(104%);
-  transition: transform var(--dur-sheet) var(--ease-spring);
+  visibility: hidden;
+  transition: transform var(--dur-sheet) var(--ease-spring), visibility 0s linear var(--dur-sheet);
   overscroll-behavior: contain;
   max-height: 88dvh;
   overflow-y: auto;
 }
 .ios-sheet[data-open="true"] {
   transform: translateY(0);
+  visibility: visible;
+  transition: transform var(--dur-sheet) var(--ease-spring), visibility 0s linear 0s;
 }
 .sheet-handle-zone {
   display: flex;

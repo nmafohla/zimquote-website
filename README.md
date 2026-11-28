@@ -1,6 +1,6 @@
 # ZimQuote Website (`zimquote.hakili.online`)
 
-Public product website, interactive A4 quote/invoice specimen, and App Store / Google Play legal pages (`/privacy`, `/terms`) for **ZimQuote** — the offline-first quoting and invoicing mobile app built by Hakili for small businesses in Zimbabwe.
+Public product website, Superhuman-inspired waitlist & 3-step video showcase, and App Store / Google Play legal pages (`/privacy`, `/terms`) for **ZimQuote** — the offline-first quoting and invoicing mobile app built by Hakili for small businesses in Zimbabwe.
 
 ---
 
@@ -11,7 +11,7 @@ Zero-build static site following `/dugu-website`, ZimQuote's **Sovereign Ledger*
 ```text
 zimquote-website/
 ├── site/                        # Exact static root served in local & production
-│   ├── index.html               # Product landing page + Live Sovereign A4 Specimen
+│   ├── index.html               # Split waitlist hero, Before/After, 3-step videos & pricing
 │   ├── 404.html                 # Custom 404 ledger page
 │   ├── privacy/index.html       # Offline-first v1.0 Privacy Policy
 │   ├── terms/index.html         # Terms of Use & Free/Pro lineage rules
@@ -20,13 +20,13 @@ zimquote-website/
 │   │   └── video/               # 3-step MP4 walkthrough clips & PNG posters
 │   ├── css/
 │   │   ├── tokens.css           # Sovereign Ledger color, type, spacing & motion tokens
-│   │   ├── layout.css           # Responsive 4/8/12-col grid, header, sections & footer
-│   │   ├── controls.css         # Tactile HIG controls, cards & iOS bottom sheets
-│   │   ├── specimen.css         # Live Sovereign A4 quote/invoice specimen styles
-│   │   └── video-showcase.css   # Interactive 3-step video player & 4-tile bento layout
+│   │   ├── layout.css           # Superhuman split hero, responsive layout & footer
+│   │   ├── controls.css         # Tactile HIG controls, waitlist input & iOS bottom sheets
+│   │   ├── specimen.css         # Hero device video frame, PDF floater & Before/After cards
+│   │   └── video-showcase.css   # Interactive 3-step video player styles
 │   └── js/
-│       ├── ledger-math.mjs      # Pure integer-cent USD/ZiG & VAT calculation module
-│       └── app.mjs              # Progressive enhancement for A4 switcher & mobile sheets
+│       ├── ledger-math.mjs      # Tested integer-cent USD/ZiG & VAT calculation module
+│       └── app.mjs              # Progressive enhancement for waitlist, videos & sheets
 ├── tests/
 │   └── ledger-math.test.mjs     # Node test suite for VAT math & project standards
 ├── scripts/

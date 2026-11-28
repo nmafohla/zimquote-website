@@ -32,6 +32,15 @@
           <button type="button" class="btn btn--ghost-dark btn--compact menu-trigger" data-open-sheet="mobile-nav-sheet" aria-controls="mobile-nav-sheet" aria-label="Open menu">Menu</button>
         </div>
       </div>
+      <noscript>
+        <div class="noscript-nav">
+          <a href="#compare">Before &amp; After</a>
+          <a href="#demo">See It Work</a>
+          <a href="#pricing">Pricing</a>
+          <a href="/privacy">Privacy</a>
+          <a href="/terms">Terms</a>
+        </div>
+      </noscript>
     </header>
 
     <main id="top">
@@ -47,10 +56,11 @@
               and bank details—sent in under two minutes, even offline.
             </p>
 
-            <form id="waitlist-form" class="waitlist-form" action="mailto:support@hakili.co.zw" method="get" novalidate>
+            <form id="waitlist-form" class="waitlist-form" action="mailto:support@hakili.co.zw" method="get">
               <label for="waitlist-contact" class="sr-only">Email or +263 WhatsApp number</label>
               <input
                 id="waitlist-contact"
+                name="body"
                 class="waitlist-input"
                 type="text"
                 inputmode="email"
@@ -181,6 +191,12 @@
               </div>
             </div>
           </div>
+          <noscript>
+            <div class="noscript-videos">
+              <video controls poster="/assets/video/step2_00.png" src="/assets/video/step2_currency.mp4" class="demo-video"></video>
+              <video controls poster="/assets/video/step3_00.png" src="/assets/video/step3_whatsapp.mp4" class="demo-video"></video>
+            </div>
+          </noscript>
         </div>
       </section>
 
@@ -233,7 +249,7 @@
     <div id="sheet-backdrop" class="sheet-backdrop" data-open="false"></div>
 
     <!-- Mobile Nav Sheet -->
-    <aside id="mobile-nav-sheet" class="ios-sheet" data-open="false" aria-hidden="true" aria-label="Menu">
+    <aside id="mobile-nav-sheet" class="ios-sheet" data-open="false" aria-hidden="true" inert aria-label="Menu">
       <div class="sheet-handle-zone" aria-hidden="true"><span class="sheet-pill"></span></div>
       <div class="sheet-stack">
         <a class="btn btn--secondary btn--full" href="#compare">Before &amp; After</a>
@@ -246,7 +262,7 @@
     </aside>
 
     <!-- Superhuman-Style Post-Signup Thank You & Share Sheet -->
-    <aside id="thankyou-sheet" class="ios-sheet" data-open="false" aria-hidden="true" aria-label="Early access next steps">
+    <aside id="thankyou-sheet" class="ios-sheet" data-open="false" aria-hidden="true" inert aria-label="Early access next steps">
       <div class="sheet-handle-zone" aria-hidden="true"><span class="sheet-pill"></span></div>
       <p class="eyebrow">Step 2 of 2 · Confirm &amp; Skip the Wait</p>
       <h3 class="card-title">You’re almost in (<span id="thanks-contact" class="tnum"></span>)</h3>

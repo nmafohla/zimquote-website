@@ -4,6 +4,7 @@ import { fileURLToPath } from 'node:url';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.resolve(__dirname, '..');
+const SITE_DIR = path.join(ROOT, 'site');
 const MAX_LINES = 400;
 const SECRET_PATTERNS = [
   /sk-[A-Za-z0-9]{16,}/,
@@ -53,6 +54,27 @@ for (const file of allFiles) {
       }
     }
   }
+
+  if (file.startsWith(SITE_DIR) && file.endsWith('.html')) {
+    for (const match of content.matchAll(/(?:href|src|poster)="(\/[^"#?]+)"/g)) {
+      const target = match[1];
+      if (target === '/') continue;
+      const diskPath = path.join(SITE_DIR, target);
+      const candidates = [diskPath, `${diskPath}.html`, path.join(diskPath, 'index.html')];
+      let found = false;
+      for (const candidate of candidates) {
+        try {
+          const stat = await fs.stat(candidate);
+          if (stat.isFile()) found = true;
+        } catch {
+          // try next candidate
+        }
+      }
+      if (!found) {
+        errors.push(`${rel}: broken local asset or route link "${target}"`);
+      }
+    }
+  }
 }
 
 if (errors.length > 0) {
@@ -60,4 +82,4 @@ if (errors.length > 0) {
   process.exit(1);
 }
 
-console.log(`Checked ${allFiles.length} files: all <= ${MAX_LINES} lines and zero secret matches.`);
+console.log(`Checked ${allFiles.length} files: all <= ${MAX_LINES} lines, valid local links, and zero secret matches.`);

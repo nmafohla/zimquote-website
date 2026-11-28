@@ -60,6 +60,7 @@ function setupWaitlistFlow(openSheet) {
     });
   });
 
+  form.setAttribute('novalidate', '');
   form.addEventListener('submit', (event) => {
     event.preventDefault();
     const raw = input.value.trim();
@@ -139,6 +140,7 @@ function setupSheets() {
     if (!activeSheet) return;
     activeSheet.dataset.open = 'false';
     activeSheet.setAttribute('aria-hidden', 'true');
+    activeSheet.setAttribute('inert', '');
     activeSheet.style.transform = '';
     if (backdrop) backdrop.dataset.open = 'false';
     document.body.style.overflow = '';
@@ -156,6 +158,7 @@ function setupSheets() {
     lastTrigger = trigger || null;
     target.dataset.open = 'true';
     target.setAttribute('aria-hidden', 'false');
+    target.removeAttribute('inert');
     if (backdrop) backdrop.dataset.open = 'true';
     document.body.style.overflow = 'hidden';
   }
