@@ -114,11 +114,11 @@
 
 @media (min-width: 64rem) {
   .hero-stage {
-    padding-bottom: var(--space-xl);
+    padding-bottom: var(--space-lg);
   }
   .pdf-floater {
     position: relative;
-    margin: -2.25rem 0 0 auto;
+    margin: -0.625rem 0 0 auto;
     width: 82%;
     z-index: 2;
   }
