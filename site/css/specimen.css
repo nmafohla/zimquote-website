@@ -31,6 +31,10 @@
   color: var(--color-ink);
   font-weight: 600;
 }
+.device-frame__link {
+  color: var(--color-primary);
+  text-decoration: none;
+}
 .pdf-floater {
   background-color: var(--color-surface);
   border: 1px solid var(--color-border);
@@ -116,7 +120,11 @@
   .hero-stage {
     padding-bottom: var(--space-lg);
   }
-  .pdf-floater {
+  .device-frame__link {
+  color: var(--color-primary);
+  text-decoration: none;
+}
+.pdf-floater {
     position: relative;
     margin: -0.625rem 0 0 auto;
     width: 82%;

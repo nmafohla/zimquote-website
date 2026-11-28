@@ -16,6 +16,7 @@ const SECRET_PATTERNS = [
 ];
 
 const IGNORE_DIRS = new Set(['.git', 'node_modules', 'dist', 'build', 'coverage']);
+const BINARY_EXTS = new Set(['.png', '.jpg', '.jpeg', '.webp', '.mp4', '.ico', '.woff2']);
 
 async function walk(dir) {
   const entries = await fs.readdir(dir, { withFileTypes: true });
@@ -37,6 +38,7 @@ const errors = [];
 
 for (const file of allFiles) {
   const rel = path.relative(ROOT, file);
+  if (BINARY_EXTS.has(path.extname(file).toLowerCase())) continue;
   const content = await fs.readFile(file, 'utf8');
   const lineCount = content.split('\n').length;
 
