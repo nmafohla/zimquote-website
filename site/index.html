@@ -2,292 +2,260 @@
 <html lang="en-GB">
   <head>
     <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
     <meta name="theme-color" content="#0b1c30" />
-    <title>ZimQuote — The Fastest Quote-to-WhatsApp PDF for Zimbabwe</title>
-    <meta name="description" content="Stop sending informal WhatsApp price texts. Create a branded USD or ZiG quote PDF and send it on WhatsApp in under two minutes." />
+    <title>ZimQuote — The fastest quote-to-WhatsApp PDF for Zimbabwe</title>
+    <meta name="description" content="Stop sending informal WhatsApp prices. Create a branded USD or ZiG quote PDF and send it on WhatsApp in under two minutes, even offline." />
     <link rel="icon" type="image/svg+xml" href="/assets/zimquote-icon.svg" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet" />
-    <link rel="stylesheet" href="/css/tokens.css" />
-    <link rel="stylesheet" href="/css/layout.css" />
-    <link rel="stylesheet" href="/css/controls.css" />
-    <link rel="stylesheet" href="/css/specimen.css" />
-    <link rel="stylesheet" href="/css/video-showcase.css" />
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="/css/launch.css" />
   </head>
   <body>
-    <header class="site-header">
-      <div class="site-header__inner">
-        <a class="brand-lockup" href="/">
-          <img class="brand-lockup__icon" src="/assets/zimquote-icon.svg" alt="ZimQuote logo" width="32" height="32" />
-          <span class="brand-lockup__name">ZimQuote</span>
-        </a>
-        <nav class="site-nav" aria-label="Primary">
-          <a class="site-nav__link" href="#compare">Before &amp; After</a>
-          <a class="site-nav__link" href="#demo">See It Work</a>
-          <a class="site-nav__link" href="#pricing">Pricing</a>
+    <header class="header">
+      <div class="wrap header-row">
+        <a class="brand" href="/"><img src="/assets/zimquote-icon.svg" alt="" width="32" height="32" /> ZimQuote</a>
+        <nav class="nav" aria-label="Primary">
+          <a href="#compare">Before & after</a>
+          <a href="#lab">Try a quote</a>
+          <a href="#pricing">Pricing</a>
         </nav>
         <div class="header-actions">
-          <button type="button" class="btn btn--ghost-dark btn--compact menu-trigger" data-open-sheet="mobile-nav-sheet" aria-controls="mobile-nav-sheet" aria-label="Open menu">Menu</button>
+          <a class="btn btn-paper" href="#access">Early access</a>
+          <button type="button" class="menu-btn" aria-expanded="false" aria-controls="mobile-nav">Menu</button>
         </div>
       </div>
-      <noscript>
-        <div class="noscript-nav">
-          <a href="#compare">Before &amp; After</a>
-          <a href="#demo">See It Work</a>
-          <a href="#pricing">Pricing</a>
-          <a href="/privacy">Privacy</a>
-          <a href="/terms">Terms</a>
-        </div>
-      </noscript>
+      <nav id="mobile-nav" class="mobile-nav" aria-label="Mobile">
+        <a href="#compare">Before & after</a>
+        <a href="#lab">Try a quote</a>
+        <a href="#pricing">Pricing</a>
+      </nav>
     </header>
-
-    <main id="top">
-      <!-- Superhuman-Inspired Split Hero -->
-      <section class="hero-split">
-        <div class="hero-split__diagonal" aria-hidden="true"></div>
-        <div class="container hero-split__grid">
+    <main>
+      <section class="hero">
+        <div class="wrap hero-grid">
           <div>
-            <p class="hero-eyebrow">ZimQuote · iPhone &amp; Android</p>
-            <h1 class="hero-headline">The fastest quote-to-WhatsApp PDF ever made.</h1>
-            <p class="hero-sub">
-              Turn any <em>“How much?”</em> WhatsApp message into a branded USD or ZiG quote PDF with your EcoCash
-              and bank details—sent in under two minutes, even offline.
-            </p>
-
-            <form id="waitlist-form" class="waitlist-form" action="mailto:support@hakili.co.zw" method="get">
-              <label for="waitlist-contact" class="sr-only">Email or +263 WhatsApp number</label>
-              <input
-                id="waitlist-contact"
-                name="body"
-                class="waitlist-input"
-                type="text"
-                inputmode="email"
-                autocomplete="email"
-                placeholder="Enter email or +263 number"
-                required
-              />
-              <button type="submit" class="btn btn--accent">Get Early Access</button>
+            <p><span class="dot"></span>Launching soon · iPhone and Android</p>
+            <h1 class="display">The fastest quote-to-WhatsApp PDF ever made.</h1>
+            <p class="lede">Turn any “How much?” into a branded USD or ZiG quote, with your EcoCash and bank details already on the page. Sent in under two minutes — even with no data.</p>
+            <form class="wait" id="access" data-waitlist>
+              <div class="wait-row">
+                <label class="sr" for="access-contact">Email or +263 WhatsApp number</label>
+                <input id="access-contact" name="contact" inputmode="email" autocomplete="email" placeholder="Email or +263 number" required />
+                <button class="btn btn-primary" type="submit">Get early access</button>
+              </div>
+              <p class="alert" role="alert" hidden></p>
+              <p class="note">First 5 shared PDFs free. App Store and Google Play launching soon.</p>
             </form>
-            <p id="waitlist-error" class="waitlist-error" role="alert" aria-live="polite"></p>
-            <p class="hero-footnote tnum">App Store &amp; Google Play coming soon · First 5 shared PDFs free.</p>
           </div>
-
-          <!-- Overlapping Phone Video + Branded PDF Outcome -->
-          <div class="hero-stage">
-            <div class="device-frame">
-              <video
-                class="device-frame__video"
-                autoplay
-                muted
-                loop
-                playsinline
-                poster="/assets/video/step3_00.png"
-                src="/assets/video/step3_whatsapp.mp4"
-              ></video>
-              <div class="device-frame__bar">
-                <span>Quote → A4 PDF → WhatsApp → Paid</span>
-                <a class="device-frame__link" href="#demo">3 clips ↓</a>
+          <div class="stage">
+            <div class="phone" data-phone>
+              <div class="phone-top"><span class="tnum">09:41</span><span>Offline</span></div>
+              <div class="phone-body" data-screen="0">
+                <p class="biz">Your business</p>
+                <h3 class="display" style="font-size:1.6rem;margin:0.2rem 0 0.8rem">Mafohla Electrical</h3>
+                <div class="field"><span>Phone</span><span class="tnum">+263 77 123 4567</span></div>
+                <div class="field"><span>EcoCash</span><span class="tnum">0771 234 567</span></div>
+                <div class="field"><span>Bank</span><span>CBZ Nostro USD</span></div>
+                <p class="ready" style="display:inline-block;margin-top:0.8rem">Saved on this device</p>
+              </div>
+              <div class="phone-body" data-screen="1" hidden>
+                <p class="biz tnum">QT-0014 · USD · exclusive VAT</p>
+                <p>Tatenda Moyo</p>
+                <div class="field"><span>DB board & breakers</span><span class="tnum">45.00</span></div>
+                <div class="field"><span>Labour, 4 hours</span><span class="tnum">30.00</span></div>
+                <div class="field"><span>Cable & sundries</span><span class="tnum">12.50</span></div>
+                <p class="tnum" style="text-align:right;font-family:var(--display);font-size:1.5rem">100.63 USD</p>
+              </div>
+              <div class="phone-body" data-screen="2" hidden>
+                <p class="biz">Share sheet</p>
+                <h3 class="display" style="font-size:1.4rem">QT-0014_Tatenda_Moyo.pdf</h3>
+                <p>Branded A4 · <span class="tnum">100.63 USD</span> · EcoCash and bank already on the page.</p>
+                <p class="btn btn-primary btn-block">Send on WhatsApp</p>
               </div>
             </div>
-
-            <aside class="pdf-floater tnum" aria-label="Sample WhatsApp PDF card">
-              <div class="pdf-floater__top">
-                <div>
-                  <p class="pdf-floater__biz">Mafohla Electrical (Sample)</p>
-                  <p class="pdf-floater__sub">QT-0014_Tatenda_Moyo.pdf · 28/11/2026</p>
+            <div class="tabs" role="tablist" aria-label="How ZimQuote works">
+              <button type="button" role="tab" aria-selected="true" data-step="0">1. Save</button>
+              <button type="button" role="tab" aria-selected="false" data-step="1">2. Price</button>
+              <button type="button" role="tab" aria-selected="false" data-step="2">3. WhatsApp</button>
+            </div>
+            <p class="caption" data-caption>Logo, +263 phone, EcoCash and bank details stay on the phone for every quote after this.</p>
+            <p class="tiny" style="color:var(--mist)">The PDF they actually receive</p>
+            <article class="sheet fold-ink compact" aria-label="QT-0014 specimen quote">
+              <div class="sheet-pad">
+                <div class="sheet-head"><div><p class="biz">Mafohla Electrical</p><p class="tnum">QT-0014 · Tatenda Moyo</p></div><span class="ready">Ready to pay</span></div>
+                <p class="tiny tnum" style="color:var(--muted);font-weight:500">28/11/2026 · Specimen</p>
+              </div>
+              <div class="total-bar"><div class="sheet-head"><span class="tiny" style="color:var(--primary)">TOTAL DUE</span><strong class="tnum">94.88 USD</strong></div><p class="tiny" style="color:var(--slate);font-weight:500">EcoCash 0771 234 567 · CBZ Nostro USD</p></div>
+            </article>
+          </div>
+        </div>
+      </section>
+      <section class="facts" aria-label="What ZimQuote handles"><ul class="wrap" style="display:contents">
+        <li><p class="tiny" style="color:var(--primary)">OFFLINE FIRST</p><p>Quotes live on the phone. No bundle, no waiting on signal.</p></li>
+        <li><p class="tiny" style="color:var(--primary)">USD OR ZIG</p><p>One currency per document. Totals in integer cents, not floats.</p></li>
+        <li><p class="tiny" style="color:var(--primary)">15% VAT</p><p>None, added, or included. Delivery is never part of the tax.</p></li>
+        <li><p class="tiny" style="color:var(--primary)">WHATSAPP PDF</p><p>A branded A4 with EcoCash, bank, and a document number.</p></li>
+      </ul></section>
+      <section class="section" id="compare">
+        <div class="wrap">
+          <p class="kicker">Why businesses switch</p>
+          <h2 class="display">Messy WhatsApp texts cost you the job.</h2>
+          <div class="split" style="margin-top:2rem">
+            <article class="before">
+              <p class="tiny danger">BEFORE · A PRICE TEXT</p>
+              <h3>Easy to misread. Easy to ignore.</h3>
+              <div class="bubble in">how much for the db board and labour</div>
+              <div class="bubble out">labour 30 materials 50 total 80 send ecocash 077…</div>
+              <p class="muted">No business name, no itemised lines, no due date, and you retype the payment details every single time.</p>
+            </article>
+            <article>
+              <p class="tiny good">AFTER · A ZIMQUOTE PDF</p>
+              <div class="wa" data-wa>
+                <div class="wa-head"><span class="avatar">TM</span><span><strong>Tatenda Moyo</strong><br /><span class="tiny" style="color:var(--mist)">WHATSAPP</span></span></div>
+                <div class="wa-body">
+                  <p class="bubble in">how much for the db board and labour</p>
+                  <div class="sent-bubble" data-sent hidden>
+                    <div class="pdf-row"><span class="pdf-mark">PDF</span><span><strong>QT-0014_Tatenda_Moyo.pdf</strong><br /><span class="tiny tnum" style="color:var(--muted)">A4 PDF · 94.88 USD</span></span></div>
+                    <p>EcoCash and bank details are on the PDF.</p>
+                    <p class="tiny tnum good">14:08 · SENT</p>
+                  </div>
                 </div>
-                <span class="status-chip status-chip--paid">Ready to Pay</span>
+                <div class="wa-dock">
+                  <div class="pdf-row" data-attach>
+                    <span class="pdf-mark">PDF</span>
+                    <span><strong>QT-0014_Tatenda_Moyo.pdf</strong><br /><span class="tiny tnum" style="color:var(--muted)">A4 PDF · 94.88 USD · ready to send</span></span>
+                  </div>
+                  <div class="composer">
+                    <p data-caption-wa>Caption optional</p>
+                    <button type="button" class="send" data-send aria-label="Send PDF on WhatsApp">Send</button>
+                  </div>
+                </div>
               </div>
-              <div class="pdf-floater__total-row">
-                <span>Total Due (USD)</span>
-                <span class="pdf-floater__amount">80.00 USD</span>
-              </div>
-              <p class="pdf-floater__rail">EcoCash 0771 234 567 · QR &amp; Bank details attached</p>
-            </aside>
-          </div>
-        </div>
-      </section>
-
-      <!-- Before vs After -->
-      <section id="compare" class="section-block">
-        <div class="container">
-          <div class="section-header">
-            <p class="eyebrow">Why Businesses Switch</p>
-            <h2 class="section-title">Messy WhatsApp texts cost you the job.</h2>
-          </div>
-
-          <div class="compare-grid">
-            <article class="compare-bad">
-              <span class="eyebrow eyebrow--danger">Before · Informal WhatsApp Text</span>
-              <h3 class="card-title">Easy to misread. Easy to ignore.</h3>
-              <p class="chat-bubble-bad">“Labour $30, materials $50, total $80. Send to EcoCash 077…”</p>
-              <p class="card-copy">No business name, no itemised breakdown, no payment reference, and you retype bank details every single time.</p>
-            </article>
-
-            <article class="compare-good">
-              <span class="eyebrow eyebrow--success">After · ZimQuote Branded PDF</span>
-              <h3 class="card-title">Clear, branded, and ready to pay.</h3>
-              <p class="chat-bubble-good"><strong>QT-0014.pdf</strong> · Itemised USD or ZiG lines · Due date · EcoCash, InnBucks &amp; QR stamped automatically.</p>
-              <p class="card-copy">Clients trust it, forward it for approval, and pay faster—while you track quoted, invoiced, and paid in one place.</p>
+              <article class="sheet" aria-label="QT-0014 specimen quote" style="margin-top:1rem">
+                <div class="sheet-pad">
+                  <div class="sheet-head"><div><p class="biz">Mafohla Electrical</p><p class="tnum">QT-0014 · Tatenda Moyo</p></div><span class="ready">Ready to pay</span></div>
+                  <p class="tiny tnum" style="color:var(--muted);font-weight:500">28/11/2026 · Specimen · not a tax invoice</p>
+                </div>
+                <ul class="lines">
+                  <li class="sheet-head"><span>DB board & breakers · ×1</span><span class="tnum">45.00</span></li>
+                  <li class="sheet-head"><span>Labour, 4 hours · ×1</span><span class="tnum">30.00</span></li>
+                  <li class="sheet-head"><span>Cable & sundries · ×1</span><span class="tnum">12.50</span></li>
+                </ul>
+                <div class="totals">
+                  <div class="row"><span>Subtotal</span><span class="tnum">87.50</span></div>
+                  <div class="row"><span>Trade discount</span><span class="tnum">−5.00</span></div>
+                  <div class="row"><span>VAT 15%</span><span class="tnum">12.38</span></div>
+                </div>
+                <div class="total-bar"><div class="sheet-head"><span class="tiny" style="color:var(--primary)">TOTAL DUE</span><strong class="tnum">94.88 USD</strong></div><p>EcoCash 0771 234 567 · CBZ Nostro USD</p></div>
+              </article>
+              <p class="muted">The same PDF sits in WhatsApp, ready to send. Clients forward it for approval and pay against a document number.</p>
             </article>
           </div>
         </div>
       </section>
-
-      <!-- 3-Step Video Walkthrough -->
-      <section id="demo" class="section-block section-block--surface">
-        <div class="container">
-          <div class="section-header">
-            <p class="eyebrow">See It Work · 12 Seconds</p>
-            <h2 class="section-title">Quote → Branded PDF → WhatsApp → Paid.</h2>
-          </div>
-
-          <div class="demo-grid">
-            <div class="demo-steps" role="tablist" aria-label="ZimQuote walkthrough steps">
-              <button type="button" class="demo-tab" role="tab" aria-selected="true" data-demo-step="0">
-                <span class="demo-tab__top">
-                  <span class="demo-tab__title">1. Save your business once</span>
-                  <span class="demo-tab__num tnum">0:04</span>
-                </span>
-                <span class="demo-tab__desc">Logo, +263 phone, and EcoCash or bank details saved for every future quote.</span>
-                <span class="demo-progress" aria-hidden="true"><span class="demo-progress__bar"></span></span>
-              </button>
-
-              <button type="button" class="demo-tab" role="tab" aria-selected="false" data-demo-step="1">
-                <span class="demo-tab__top">
-                  <span class="demo-tab__title">2. Price in USD or ZiG</span>
-                  <span class="demo-tab__num tnum">0:04</span>
-                </span>
-                <span class="demo-tab__desc">Add items cleanly—works completely offline with zero data bundle.</span>
-                <span class="demo-progress" aria-hidden="true"><span class="demo-progress__bar"></span></span>
-              </button>
-
-              <button type="button" class="demo-tab" role="tab" aria-selected="false" data-demo-step="2">
-                <span class="demo-tab__top">
-                  <span class="demo-tab__title">3. Share PDF to WhatsApp</span>
-                  <span class="demo-tab__num tnum">0:04</span>
-                </span>
-                <span class="demo-tab__desc">Send straight to your customer’s WhatsApp chat, then mark Paid in 1 tap.</span>
-                <span class="demo-progress" aria-hidden="true"><span class="demo-progress__bar"></span></span>
-              </button>
-            </div>
-
-            <div class="demo-stage">
-              <video
-                id="demo-video"
-                class="demo-video"
-                autoplay
-                muted
-                playsinline
-                controls
-                poster="/assets/video/step1_00.png"
-                src="/assets/video/step1_offline.mp4"
-              ></video>
-              <div class="demo-stage__bar">
-                <span id="demo-caption" class="demo-stage__caption">Step 1/3 · Business &amp; EcoCash details saved once</span>
-                <button type="button" id="demo-replay" class="btn btn--secondary btn--compact">Replay</button>
+      <section class="section lab" id="lab">
+        <div class="wrap">
+          <p class="kicker">Try the ledger</p>
+          <h2 class="display">Price a job the way the app does.</h2>
+          <p class="lede muted">Integer cents only. One currency per document. VAT at 15% applies to the subtotal after discount — never to delivery.</p>
+          <div class="lab-grid" style="margin-top:2rem" data-lab>
+            <div>
+              <p class="sticky-total">Total due<strong class="tnum" data-live>94.88 USD</strong></p>
+              <div class="split" style="grid-template-columns:1fr 1fr;gap:0.75rem">
+                <div><p class="seg-label">Currency</p><div class="seg" role="group" aria-label="Currency">
+                  <button type="button" data-currency="USD" aria-pressed="true">USD</button>
+                  <button type="button" data-currency="ZiG" aria-pressed="false">ZiG</button>
+                </div></div>
+                <div><p class="seg-label">VAT</p><div class="seg" role="group" aria-label="VAT">
+                  <button type="button" data-vat="none" aria-pressed="false">No VAT</button>
+                  <button type="button" data-vat="exclusive" aria-pressed="true">+15%</button>
+                  <button type="button" data-vat="inclusive" aria-pressed="false">Inside</button>
+                </div></div>
+              </div>
+              <p class="muted" data-vat-copy>15% VAT is added on subtotal minus discount. Delivery is never taxed.</p>
+              <ul class="qty" data-lines></ul>
+              <div class="toggles">
+                <button type="button" class="toggle" data-discount aria-pressed="true"><strong>Trade discount</strong><br /><span class="tnum" data-discount-label></span></button>
+                <button type="button" class="toggle" data-delivery aria-pressed="false"><strong>Delivery</strong><br /><span class="tnum" data-delivery-label></span></button>
               </div>
             </div>
-          </div>
-          <noscript>
-            <div class="noscript-videos">
-              <video controls poster="/assets/video/step2_00.png" src="/assets/video/step2_currency.mp4" class="demo-video"></video>
-              <video controls poster="/assets/video/step3_00.png" src="/assets/video/step3_whatsapp.mp4" class="demo-video"></video>
+            <div>
+              <p class="tiny" style="color:var(--primary)">WHAT LEAVES ON WHATSAPP</p>
+              <article class="sheet" data-sheet aria-live="polite"></article>
+              <p class="muted" data-empty hidden>Add at least one line. A blank quote does not get paid.</p>
             </div>
-          </noscript>
+          </div>
         </div>
       </section>
-
-      <!-- Simple Pricing -->
-      <section id="pricing" class="section-block">
-        <div class="container">
-          <div class="section-header">
-            <p class="eyebrow">Simple Pricing</p>
-            <h2 class="section-title">Start free on your next 5 quotes.</h2>
-          </div>
-
-          <div class="pricing-grid">
-            <article class="ledger-card">
-              <span class="eyebrow">Free Starter</span>
-              <p class="price-figure tnum">0.00 USD</p>
-              <ul class="check-list">
-                <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M20 6 9 17l-5-5" stroke-linecap="round" stroke-linejoin="round"/></svg><span><strong>5 free shared PDFs</strong> (converting Quote → Invoice is free)</span></li>
-                <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M20 6 9 17l-5-5" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Up to <strong>2 businesses</strong> &amp; 10 saved items each</span></li>
-                <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M20 6 9 17l-5-5" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Your logo &amp; colour + subtle ZimQuote footer</span></li>
+      <section class="section"><div class="wrap job">
+        <div><p class="kicker">Built for the job</p><h2 class="display">One setup. Every quote after that is faster.</h2></div>
+        <ol class="steps">
+          <li><span class="num tnum">01</span><div><h3>Save the business once</h3><p class="muted">Name, logo, colour, +263 phone, EcoCash or bank. Every later PDF already knows who you are.</p></div></li>
+          <li><span class="num tnum">02</span><div><h3>Price the job offline</h3><p class="muted">Catalogue items, a discount, delivery if you charge it. Switch USD or ZiG without opening a spreadsheet.</p></div></li>
+          <li><span class="num tnum">03</span><div><h3>Send the PDF, then mark it paid</h3><p class="muted">Share into the customer’s WhatsApp. When the money lands, one tap moves the job to paid.</p></div></li>
+        </ol>
+      </div></section>
+      <section class="section" id="pricing" style="background:var(--paper);border-top:1px solid var(--line)">
+        <div class="wrap">
+          <p class="kicker">Simple pricing</p>
+          <h2 class="display">Start free on your next 5 quotes.</h2>
+          <div class="prices">
+            <article class="card free">
+              <p class="kicker">Free starter</p>
+              <p class="display tnum">0.00 USD</p>
+              <ul class="checks">
+                <li><span class="mark">✓</span><span>5 shared PDFs. Converting a quote to an invoice is free.</span></li>
+                <li><span class="mark">✓</span><span>Up to 2 businesses and 10 saved items each.</span></li>
+                <li><span class="mark">✓</span><span>Your logo and colour, with a small ZimQuote footer.</span></li>
               </ul>
-              <a class="btn btn--secondary btn--full" href="#top">Join Early Access</a>
+              <a class="btn btn-line" href="#access">Join early access</a>
             </article>
-
-            <article class="ledger-card ledger-card--featured">
-              <span class="eyebrow">ZimQuote Pro</span>
-              <p class="price-figure">Unlimited PDFs</p>
-              <ul class="check-list">
-                <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M20 6 9 17l-5-5" stroke-linecap="round" stroke-linejoin="round"/></svg><span><strong>Unlimited</strong> quotes, invoices &amp; WhatsApp PDFs</span></li>
-                <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M20 6 9 17l-5-5" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Up to <strong>20 businesses</strong> &amp; unlimited saved items</span></li>
-                <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M20 6 9 17l-5-5" stroke-linecap="round" stroke-linejoin="round"/></svg><span><strong>Your brand only</strong> — ZimQuote watermark removed</span></li>
+            <article class="card pro">
+              <p class="tiny" style="color:var(--mist)">ZIMQUOTE PRO</p>
+              <p class="display">Unlimited PDFs</p>
+              <ul class="checks">
+                <li><span class="mark">✓</span><span>Unlimited quotes, invoices, and WhatsApp PDFs.</span></li>
+                <li><span class="mark">✓</span><span>Up to 20 businesses and an unlimited catalogue.</span></li>
+                <li><span class="mark">✓</span><span>Your brand only — the ZimQuote footer comes off.</span></li>
               </ul>
-              <a class="btn btn--primary btn--full" href="#top">Request Pro Early Access</a>
+              <a class="btn btn-paper btn-block" href="#access">Request Pro early access</a>
             </article>
           </div>
+          <p class="muted">Saving a draft, editing a document, re-sharing it, or turning a quote into an invoice does not use another credit. Store price for Pro is set at launch. Hakili never sees your card or EcoCash PIN.</p>
+        </div>
+      </section>
+      <section class="section" id="questions"><div class="wrap" style="max-width:46rem">
+        <h2 class="display">Questions, answered plainly.</h2>
+        <div class="faq">
+          <details><summary>Does it work without data? <span>+</span></summary><p>Yes. Version 1.0 stores the business, customers, catalogue, quotes, and invoices on the phone. The PDF is created on the device. You only need a connection when you choose to share it.</p></details>
+          <details><summary>Can one quote mix USD and ZiG? <span>+</span></summary><p>No. Each document is a single currency, USD or ZiG. That keeps the cents exact and the PDF unambiguous for the person paying.</p></details>
+          <details><summary>Do you keep a copy of my quotes? <span>+</span></summary><p>Not in v1.0. Hakili does not run a cloud database of your documents. If you delete the app without a phone backup, the local records go with it. Optional sync, if it ever ships, will be opt-in.</p></details>
+          <details><summary>When is it on the stores? <span>+</span></summary><p>Launching soon on the App Store and Google Play. Early access is a small batch of builds. Confirm by email so we know the address is real.</p></details>
+          <details><summary>Does ZimQuote take the EcoCash payment? <span>+</span></summary><p>No. It prints your payment instructions and a total. You still receive the money yourself. It is not tax, fiscalisation, or legal advice.</p></details>
+        </div>
+      </div></section>
+      <section class="close">
+        <div class="wrap">
+          <h2 class="display">Be in the first batch.</h2>
+          <p class="lede" style="margin-inline:auto">Weekend builds go out in small groups. Tell us how to reach you and the trade you run.</p>
+          <form class="wait" id="access-end" data-waitlist>
+            <div class="wait-row">
+              <label class="sr" for="end-contact">Email or +263 WhatsApp number</label>
+              <input id="end-contact" name="contact" inputmode="email" autocomplete="email" placeholder="Email or +263 number" required />
+              <button class="btn btn-primary" type="submit">Get early access</button>
+            </div>
+            <p class="alert" role="alert" hidden></p>
+            <p class="note">First 5 shared PDFs free. App Store and Google Play launching soon.</p>
+          </form>
         </div>
       </section>
     </main>
-
-    <footer class="site-footer">
-      <div class="container site-footer__row">
-        <span>© 2026 ZimQuote · Built by <a href="https://hakili.co.zw" rel="noopener">hakili.co.zw</a></span>
-        <nav class="site-footer__links" aria-label="Footer">
-          <a class="site-footer__link" href="/privacy">Privacy</a>
-          <a class="site-footer__link" href="/terms">Terms</a>
-          <a class="site-footer__link" href="mailto:support@hakili.co.zw">support@hakili.co.zw</a>
-        </nav>
-      </div>
-    </footer>
-
-    <div id="sheet-backdrop" class="sheet-backdrop" data-open="false"></div>
-
-    <!-- Mobile Nav Sheet -->
-    <aside id="mobile-nav-sheet" class="ios-sheet" data-open="false" aria-hidden="true" inert aria-label="Menu">
-      <div class="sheet-handle-zone" aria-hidden="true"><span class="sheet-pill"></span></div>
-      <div class="sheet-stack">
-        <a class="btn btn--secondary btn--full" href="#compare">Before &amp; After</a>
-        <a class="btn btn--secondary btn--full" href="#demo">See It Work</a>
-        <a class="btn btn--secondary btn--full" href="#pricing">Pricing</a>
-        <a class="btn btn--secondary btn--full" href="/privacy">Privacy Policy</a>
-        <a class="btn btn--secondary btn--full" href="/terms">Terms of Use</a>
-        <button type="button" class="btn btn--primary btn--full" data-close-sheet>Close</button>
-      </div>
-    </aside>
-
-    <!-- Superhuman-Style Post-Signup Thank You & Share Sheet -->
-    <aside id="thankyou-sheet" class="ios-sheet" data-open="false" aria-hidden="true" inert aria-label="Early access next steps">
-      <div class="sheet-handle-zone" aria-hidden="true"><span class="sheet-pill"></span></div>
-      <p class="eyebrow">Step 2 of 2 · Confirm &amp; Skip the Wait</p>
-      <h3 class="card-title">You’re almost in (<span id="thanks-contact" class="tnum"></span>)</h3>
-
-      <div class="founder-note">
-        “We’re rolling out weekend beta builds in small batches so onboarding stays fast. Tell us your trade and tap
-        <strong>Confirm via Email</strong>—and if you share ZimQuote with another Zimbabwean business owner on WhatsApp,
-        we’ll bump you up the list.”
-      </div>
-
-      <p class="eyebrow eyebrow--flush">What kind of business do you run?</p>
-      <div class="trade-chips" role="group" aria-label="Business type">
-        <button type="button" class="trade-chip" data-trade="Plumber / Trades" aria-pressed="true">Plumber / Trades</button>
-        <button type="button" class="trade-chip" data-trade="Salon / Tailor" aria-pressed="false">Salon / Tailor</button>
-        <button type="button" class="trade-chip" data-trade="Mechanic" aria-pressed="false">Mechanic</button>
-        <button type="button" class="trade-chip" data-trade="Retail / Supplier" aria-pressed="false">Retail / Supplier</button>
-      </div>
-
-      <div class="sheet-stack">
-        <a id="thanks-mailto" class="btn btn--primary btn--full" href="mailto:support@hakili.co.zw?subject=ZimQuote%20Early%20Access">Confirm Request via Email</a>
-        <a id="thanks-whatsapp" class="btn btn--whatsapp btn--full" href="https://wa.me/?text=Check%20out%20ZimQuote" target="_blank" rel="noopener">Share on WhatsApp to Move Up</a>
-        <button type="button" class="btn btn--secondary btn--full" data-close-sheet>Done</button>
-      </div>
-    </aside>
-
-    <script type="module" src="/js/app.mjs"></script>
+    <footer class="footer"><div class="wrap footer-row">
+      <p>© 2026 ZimQuote · Built by <a href="https://hakili.co.zw">hakili.co.zw</a></p>
+      <nav aria-label="Footer"><a href="/privacy">Privacy</a><a href="/terms">Terms</a><a href="mailto:support@hakili.co.zw">support@hakili.co.zw</a></nav>
+    </div></footer>
+    <script type="module" src="/js/launch.mjs"></script>
   </body>
 </html>
