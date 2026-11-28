@@ -16,12 +16,14 @@ zimquote-website/
 │   ├── privacy/index.html       # Offline-first v1.0 Privacy Policy
 │   ├── terms/index.html         # Terms of Use & Free/Pro lineage rules
 │   ├── assets/
-│   │   └── zimquote-icon.svg    # Canonical vector ZimQuote mark (single source of truth)
+│   │   ├── zimquote-icon.svg    # Canonical vector ZimQuote mark (single source of truth)
+│   │   └── video/               # 3-step MP4 walkthrough clips & PNG posters
 │   ├── css/
 │   │   ├── tokens.css           # Sovereign Ledger color, type, spacing & motion tokens
 │   │   ├── layout.css           # Responsive 4/8/12-col grid, header, sections & footer
 │   │   ├── controls.css         # Tactile HIG controls, cards & iOS bottom sheets
-│   │   └── specimen.css         # Live Sovereign A4 quote/invoice specimen styles
+│   │   ├── specimen.css         # Live Sovereign A4 quote/invoice specimen styles
+│   │   └── video-showcase.css   # Interactive 3-step video player & 4-tile bento layout
 │   └── js/
 │       ├── ledger-math.mjs      # Pure integer-cent USD/ZiG & VAT calculation module
 │       └── app.mjs              # Progressive enhancement for A4 switcher & mobile sheets

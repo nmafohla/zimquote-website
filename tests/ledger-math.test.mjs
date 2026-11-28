@@ -68,7 +68,7 @@ test('none VAT mode yields zero VAT and preserves untaxed delivery', () => {
 });
 
 test('CSS component rules use tokens rather than hard-coded hex values', async () => {
-  for (const cssFile of ['layout.css', 'controls.css', 'specimen.css']) {
+  for (const cssFile of ['layout.css', 'controls.css', 'specimen.css', 'video-showcase.css']) {
     const css = await fs.readFile(path.join(SITE_DIR, 'css', cssFile), 'utf8');
     assert.equal(/#[0-9a-fA-F]{3,8}/.test(css), false, `${cssFile} should use CSS custom properties`);
   }

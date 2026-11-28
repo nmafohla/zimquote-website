@@ -4,8 +4,8 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content" />
     <meta name="theme-color" content="#f1f5f9" />
-    <title>ZimQuote — Offline Quotes &amp; Invoices for Zimbabwe</title>
-    <meta name="description" content="Create branded, itemised USD or ZiG quotes and invoices offline in under two minutes and share them as A4 PDFs over WhatsApp." />
+    <title>ZimQuote — Quote to WhatsApp PDF in Under Two Minutes</title>
+    <meta name="description" content="Turn a WhatsApp price request into a branded USD or ZiG A4 quote or invoice PDF in under two minutes—100% offline." />
     <link rel="icon" type="image/svg+xml" href="/assets/zimquote-icon.svg" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -14,15 +14,16 @@
     <link rel="stylesheet" href="/css/layout.css" />
     <link rel="stylesheet" href="/css/controls.css" />
     <link rel="stylesheet" href="/css/specimen.css" />
+    <link rel="stylesheet" href="/css/video-showcase.css" />
   </head>
   <body>
     <div class="utility-strip" role="region" aria-label="Operational status">
       <div class="utility-strip__inner">
         <span class="utility-pill">
           <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M20 6 9 17l-5-5" stroke-linecap="round" stroke-linejoin="round" /></svg>
-          100% Offline SQLite Engine · Zero Mobile Data Needed
+          100% Offline · Quote → PDF → WhatsApp → Paid
         </span>
-        <span class="tnum">USD &amp; ZiG · DD/MM/YYYY · Built for Zimbabwe (+263)</span>
+        <span class="tnum">USD &amp; ZiG · +263 · iOS &amp; Android</span>
       </div>
     </div>
 
@@ -34,13 +35,13 @@
           <span class="brand-lockup__tag">v1.0</span>
         </a>
         <nav class="site-nav" aria-label="Primary">
-          <a class="site-nav__link" href="#workflow">How It Works</a>
-          <a class="site-nav__link" href="#capabilities">Capabilities</a>
+          <a class="site-nav__link" href="#demo">Walkthrough</a>
+          <a class="site-nav__link" href="#why">Built For</a>
           <a class="site-nav__link" href="#pricing">Pricing</a>
           <a class="site-nav__link" href="/privacy">Privacy</a>
         </nav>
         <div class="header-actions">
-          <a class="btn btn--primary btn--compact header-cta-desktop" href="mailto:support@hakili.co.zw?subject=ZimQuote%20Early%20Access%20Request&amp;body=Hi%20Hakili%20team%2C%0A%0APlease%20notify%20me%20when%20ZimQuote%20launches%20on%20iOS%20and%20Android.%0A%0ABusiness%20name%3A%20%0APlatform%20(Android%20%2F%20iOS)%3A%20">Request Early Access</a>
+          <a class="btn btn--primary btn--compact header-cta-desktop" href="mailto:support@hakili.co.zw?subject=ZimQuote%20Early%20Access%20Request">Request Early Access</a>
           <button type="button" class="btn btn--secondary btn--compact menu-trigger" data-open-sheet="mobile-nav-sheet" aria-controls="mobile-nav-sheet" aria-label="Open navigation menu">
             <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" stroke-linecap="round" /></svg>
             Menu
@@ -49,8 +50,8 @@
       </div>
       <noscript>
         <div class="noscript-nav">
-          <a href="#workflow">How It Works</a>
-          <a href="#capabilities">Capabilities</a>
+          <a href="#demo">Walkthrough</a>
+          <a href="#why">Built For</a>
           <a href="#pricing">Pricing</a>
           <a href="/privacy">Privacy</a>
           <a href="/terms">Terms</a>
@@ -62,16 +63,15 @@
       <section class="hero">
         <div class="container hero__grid">
           <div>
-            <p class="eyebrow">iOS &amp; Android · Sovereign Ledger Utility</p>
-            <h1 class="hero__title">Quote on site. Share an A4 PDF on WhatsApp in under two minutes.</h1>
+            <p class="eyebrow">iOS &amp; Android · Zero Accounting Bloat</p>
+            <h1 class="hero__title">Stop sending messy WhatsApp price texts.</h1>
             <p class="hero__lead">
-              ZimQuote is an offline-first quoting and invoicing app for Zimbabwean businesses. Price jobs in
-              <strong>USD</strong> or <strong>ZiG</strong>, calculate exact 15% VAT, embed EcoCash, InnBucks, or bank
-              payment instructions, and send a crisp A4 PDF—even when mobile data is down.
+              Turn any <em>“How much?”</em> WhatsApp message into a branded A4 PDF with itemised USD or ZiG totals,
+              EcoCash/InnBucks rails, and QR payment—offline, in under two minutes.
             </p>
             <div class="hero__actions">
-              <a class="btn btn--primary" href="mailto:support@hakili.co.zw?subject=ZimQuote%20Early%20Access%20Request&amp;body=Hi%20Hakili%20team%2C%0A%0APlease%20add%20me%20to%20the%20ZimQuote%20launch%20list.%0A%0ABusiness%20name%3A%20%0APhone%20(%2B263)%3A%20">Join Launch List via Email</a>
-              <a class="btn btn--secondary" href="#pricing">Compare Free &amp; Pro</a>
+              <a class="btn btn--primary" href="mailto:support@hakili.co.zw?subject=ZimQuote%20Early%20Access%20Request&amp;body=Hi%20Hakili%20team%2C%0A%0APlease%20add%20me%20to%20the%20ZimQuote%20launch%20list.%0A%0ABusiness%20name%3A%20%0APhone%20(%2B263)%3A%20">Join Launch List</a>
+              <a class="btn btn--secondary" href="#demo">Watch 12s Walkthrough</a>
             </div>
             <div class="store-strip" aria-label="Store availability">
               <span class="store-badge">
@@ -84,9 +84,9 @@
               </span>
             </div>
             <div class="hero-metrics tnum">
-              <div><span class="metric-cell__value">&lt; 2 min</span><span class="metric-cell__label">Register to shared PDF</span></div>
-              <div><span class="metric-cell__value">0 KB</span><span class="metric-cell__label">Data required to generate</span></div>
-              <div><span class="metric-cell__value">20 slots</span><span class="metric-cell__label">Isolated businesses on Pro</span></div>
+              <div><span class="metric-cell__value">&lt; 2 min</span><span class="metric-cell__label">Quote to WhatsApp PDF</span></div>
+              <div><span class="metric-cell__value">0 KB</span><span class="metric-cell__label">Data to create PDF</span></div>
+              <div><span class="metric-cell__value">5 free</span><span class="metric-cell__label">Shared PDFs on starter</span></div>
             </div>
           </div>
 
@@ -119,12 +119,12 @@
                 <div class="doc-stamp">
                   <span id="spec-doc-type" class="doc-stamp__type">QUOTE</span>
                   <span id="spec-doc-num" class="doc-stamp__num">QT-0014</span>
-                  <span id="spec-status" class="status-chip status-chip--sent">Sent · Valid 14 Days</span>
+                  <span id="spec-status" class="status-chip status-chip--sent">Sent · 14 Days</span>
                 </div>
               </div>
 
               <div class="specimen-party">
-                <div><span class="specimen-party__label">Prepared For</span><strong>Tatenda Moyo</strong> · Avondale, Harare</div>
+                <div><span class="specimen-party__label">Prepared For</span><strong>Tatenda Moyo</strong> · Avondale</div>
                 <div><span class="specimen-party__label">Issue Date</span><span>28/11/2026</span></div>
               </div>
 
@@ -132,7 +132,7 @@
                 <table class="ledger-table">
                   <thead>
                     <tr>
-                      <th scope="col">Itemised Description</th>
+                      <th scope="col">Item</th>
                       <th scope="col" class="num">Qty</th>
                       <th scope="col" class="num col-rate">Rate</th>
                       <th scope="col" class="num">Amount</th>
@@ -140,19 +140,19 @@
                   </thead>
                   <tbody>
                     <tr>
-                      <td>5kVA Hybrid Solar Inverter (48V)</td>
+                      <td>5kVA Hybrid Solar Inverter</td>
                       <td class="num">1</td>
                       <td id="spec-rate-0" class="num col-rate">620.00 USD</td>
                       <td id="spec-line-0" class="num">620.00 USD</td>
                     </tr>
                     <tr>
-                      <td>LiFePO4 Wall Battery Mount &amp; Cabling Kit</td>
+                      <td>LiFePO4 Mount &amp; Cabling</td>
                       <td class="num">2</td>
                       <td id="spec-rate-1" class="num col-rate">95.00 USD</td>
                       <td id="spec-line-1" class="num">190.00 USD</td>
                     </tr>
                     <tr>
-                      <td>Installation, Earthing &amp; Changeover Labour</td>
+                      <td>Installation &amp; Changeover</td>
                       <td class="num">1</td>
                       <td id="spec-rate-2" class="num col-rate">165.00 USD</td>
                       <td id="spec-line-2" class="num">165.00 USD</td>
@@ -163,15 +163,15 @@
 
               <div class="specimen-totals">
                 <div class="totals-row"><span>Subtotal</span><span id="spec-subtotal">975.00 USD</span></div>
-                <div class="totals-row"><span>Trade Discount</span><span id="spec-discount">-25.00 USD</span></div>
-                <div class="totals-row"><span id="spec-vat-label">VAT (15% Exclusive on net)</span><span id="spec-vat">142.50 USD</span></div>
-                <div class="totals-row"><span>Delivery (Harare Metro · Untaxed)</span><span id="spec-delivery">30.00 USD</span></div>
+                <div class="totals-row"><span>Discount</span><span id="spec-discount">-25.00 USD</span></div>
+                <div class="totals-row"><span id="spec-vat-label">VAT (15% Excl.)</span><span id="spec-vat">142.50 USD</span></div>
+                <div class="totals-row"><span>Delivery (Untaxed)</span><span id="spec-delivery">30.00 USD</span></div>
                 <div class="totals-row totals-row--grand"><span>Total Due</span><span id="spec-total" class="totals-val">1,122.50 USD</span></div>
               </div>
 
               <div class="specimen-payment">
                 <div>
-                  <p class="payment-meta__title">Payment Instructions</p>
+                  <p class="payment-meta__title">Payment Rails</p>
                   <p id="spec-rail" class="payment-meta__rail">EcoCash Merchant 0771 234 567 · CBZ Nostro USD</p>
                   <p id="spec-qr-label" class="payment-meta__qr">Scan to pay USD via EcoCash / InnBucks</p>
                 </div>
@@ -181,7 +181,7 @@
               </div>
 
               <div class="specimen-foot">
-                <span id="spec-lineage-note" class="watermark-note">Offline SQLite Vault · 142 KB vector A4 PDF</span>
+                <span id="spec-lineage-note" class="watermark-note">Offline SQLite · 142 KB A4 PDF</span>
                 <button type="button" class="btn btn--secondary btn--compact" data-open-sheet="whatsapp-sheet" aria-controls="whatsapp-sheet">Preview WhatsApp Share</button>
               </div>
             </article>
@@ -189,112 +189,136 @@
         </div>
       </section>
 
-      <section id="workflow" class="section-block section-block--surface">
+      <!-- Interactive App Walkthrough Videos -->
+      <section id="demo" class="section-block section-block--surface">
         <div class="container">
           <div class="section-header">
-            <p class="eyebrow">Four-Step Core Flow</p>
-            <h2 class="section-title">From job-site estimate to paid invoice without opening a laptop.</h2>
-            <p class="section-lead">No cloud sign-up wall on first launch. Register your business details once and start quoting immediately.</p>
+            <p class="eyebrow">See It In Motion · 3 Clips</p>
+            <h2 class="section-title">Quote → Branded PDF → WhatsApp → Paid.</h2>
           </div>
-          <div class="steps-grid">
-            <article class="ledger-card">
-              <span class="step-index tnum">01</span>
-              <h3 class="card-title">Register Your Business</h3>
-              <p class="card-copy">Set your business name, default currency (USD or ZiG), physical address, +263 phone, logo or clean initials badge, brand colour, and payment rails.</p>
-            </article>
-            <article class="ledger-card">
-              <span class="step-index tnum">02</span>
-              <h3 class="card-title">Itemise with Exact Maths</h3>
-              <p class="card-copy">Pick saved items from your catalogue or type custom lines. Discounts, untaxed delivery fees, and 15% exclusive or inclusive VAT calculate in exact integer cents.</p>
-            </article>
-            <article class="ledger-card">
-              <span class="step-index tnum">03</span>
-              <h3 class="card-title">Preview Branded A4 PDF</h3>
-              <p class="card-copy">ZimQuote renders a sharp A4 vector document directly on your phone—including optional VAT/TIN numbers and a 28mm payment QR code when configured.</p>
-            </article>
-            <article class="ledger-card">
-              <span class="step-index tnum">04</span>
-              <h3 class="card-title">Share to WhatsApp &amp; Convert</h3>
-              <p class="card-copy">Send the PDF straight into your customer’s WhatsApp chat. When approved, convert the quote into an invoice in one tap using zero extra PDF credits.</p>
-            </article>
+
+          <div class="demo-grid">
+            <div class="demo-steps" role="tablist" aria-label="ZimQuote walkthrough steps">
+              <button type="button" class="demo-tab" role="tab" aria-selected="true" data-demo-step="0">
+                <span class="demo-tab__top">
+                  <span class="demo-tab__title">1. Draft Offline</span>
+                  <span class="demo-tab__num tnum">0:04</span>
+                </span>
+                <span class="demo-tab__desc">Saved business, saved EcoCash rails, local SQLite commit.</span>
+                <span class="demo-progress" aria-hidden="true"><span class="demo-progress__bar"></span></span>
+              </button>
+
+              <button type="button" class="demo-tab" role="tab" aria-selected="false" data-demo-step="1">
+                <span class="demo-tab__top">
+                  <span class="demo-tab__title">2. Price in USD or ZiG</span>
+                  <span class="demo-tab__num tnum">0:04</span>
+                </span>
+                <span class="demo-tab__desc">Exact integer-cent line items and 15% VAT without a calculator.</span>
+                <span class="demo-progress" aria-hidden="true"><span class="demo-progress__bar"></span></span>
+              </button>
+
+              <button type="button" class="demo-tab" role="tab" aria-selected="false" data-demo-step="2">
+                <span class="demo-tab__top">
+                  <span class="demo-tab__title">3. Share A4 PDF on WhatsApp</span>
+                  <span class="demo-tab__num tnum">0:04</span>
+                </span>
+                <span class="demo-tab__desc">One tap into WhatsApp with payment QR, then mark paid.</span>
+                <span class="demo-progress" aria-hidden="true"><span class="demo-progress__bar"></span></span>
+              </button>
+            </div>
+
+            <div class="demo-stage">
+              <video
+                id="demo-video"
+                class="demo-video"
+                autoplay
+                muted
+                playsinline
+                controls
+                poster="/assets/video/step1_00.png"
+                src="/assets/video/step1_offline.mp4"
+              ></video>
+              <div class="demo-stage__bar">
+                <span id="demo-caption" class="demo-stage__caption">Step 1/3 · Offline SQLite setup &amp; draft (0 KB data)</span>
+                <button type="button" id="demo-replay" class="btn btn--secondary btn--compact">Replay</button>
+              </div>
+            </div>
           </div>
+
+          <noscript>
+            <div class="noscript-videos">
+              <video controls poster="/assets/video/step2_00.png" src="/assets/video/step2_currency.mp4" class="demo-video"></video>
+              <video controls poster="/assets/video/step3_00.png" src="/assets/video/step3_whatsapp.mp4" class="demo-video"></video>
+            </div>
+          </noscript>
         </div>
       </section>
 
-      <section id="capabilities" class="section-block">
+      <!-- Compact 4-Tile Bento -->
+      <section id="why" class="section-block">
         <div class="container">
           <div class="section-header">
-            <p class="eyebrow">Built for Zimbabwean Commerce</p>
-            <h2 class="section-title">Designed for bright sunlight, power cuts, and multi-venture owners.</h2>
-            <p class="section-lead">Every screen prioritises legible contrast, 48px single-handed touch targets, and honest accounting rules.</p>
+            <p class="eyebrow">Built For Real Trades</p>
+            <h2 class="section-title">Made for plumbers, salons, mechanics &amp; retailers.</h2>
           </div>
-          <div class="capabilities-grid">
+
+          <div class="bento-grid">
             <article class="ledger-card">
               <span class="icon-frame" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75"><path d="M12 3v12m0 0-4-4m4 4 4-4M4 19h16" stroke-linecap="round" stroke-linejoin="round" /></svg></span>
-              <h3 class="card-title">Offline-First SQLite Storage</h3>
-              <p class="card-copy">Your customers, catalogue, counters, and documents live locally on your phone. Create and export PDFs in basements, farms, or dead zones without waiting for signal.</p>
+              <h3 class="card-title">Zero Signal Needed</h3>
+              <p class="card-copy">Everything lives in SQLite on your phone—works during power cuts and dead zones.</p>
             </article>
+
             <article class="ledger-card">
               <span class="icon-frame" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75"><rect x="3" y="4" width="18" height="7" rx="1.5" /><rect x="3" y="14" width="18" height="6" rx="1.5" /></svg></span>
-              <h3 class="card-title">Multi-Business Isolation</h3>
-              <p class="card-copy">Manage a solar company and a catering venture on one device. Customers, catalogues, payment details, and document numbers (QT-0001, INV-0001) never mix.</p>
+              <h3 class="card-title">Multi-Business</h3>
+              <p class="card-copy">Separate customers, catalogues, and QT/INV counters per venture (2 Free, 20 Pro).</p>
             </article>
-            <article class="ledger-card">
-              <span class="icon-frame" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75"><circle cx="12" cy="12" r="9" /><path d="M9 10h6M9 14h6" stroke-linecap="round" /></svg></span>
-              <h3 class="card-title">Dedicated USD &amp; ZiG Ledgers</h3>
-              <p class="card-copy">Issue clean single-currency documents in USD or ZiG (with configurable ZiG / ZWG label in Settings), aligned with tabular numerals so columns stay effortless to scan.</p>
-            </article>
-            <article class="ledger-card">
-              <span class="icon-frame" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75"><path d="M7 17 17 7M8.5 7h.01M15.5 17h.01" stroke-linecap="round" /><rect x="3" y="3" width="18" height="18" rx="3" /></svg></span>
-              <h3 class="card-title">Accurate VAT &amp; Delivery Rules</h3>
-              <p class="card-copy">Switch between None, Exclusive, or Inclusive VAT per document. Tax applies strictly to subtotal minus discount—never delivery—with half-up rounding once per total.</p>
-            </article>
+
             <article class="ledger-card">
               <span class="icon-frame" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75"><rect x="4" y="4" width="6" height="6" /><rect x="14" y="4" width="6" height="6" /><rect x="4" y="14" width="6" height="6" /><path d="M14 14h6v6h-6z" /></svg></span>
-              <h3 class="card-title">EcoCash, InnBucks &amp; QR Ready</h3>
-              <p class="card-copy">Attach currency-matched payment methods to each business so clients know whether to pay via EcoCash, InnBucks, USD Nostro, ZiG bank transfer, or a scannable payment link QR.</p>
+              <h3 class="card-title">EcoCash &amp; QR Built In</h3>
+              <p class="card-copy">Stop retyping banking details—every PDF stamps your USD or ZiG payment rails.</p>
             </article>
+
             <article class="ledger-card">
               <span class="icon-frame" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75"><path d="M9 12l2 2 4-4" stroke-linecap="round" stroke-linejoin="round" /><path d="M12 3a9 9 0 1 0 9 9" stroke-linecap="round" /></svg></span>
-              <h3 class="card-title">Fair Document Lineage Credits</h3>
-              <p class="card-copy">Fixing a typo, re-sharing an existing PDF, duplicating a draft, or converting a quote to an invoice never burns another free credit.</p>
+              <h3 class="card-title">Quote → Invoice (0 Credits)</h3>
+              <p class="card-copy">Edits, re-shares, and Quote-to-Invoice conversions never burn another free PDF credit.</p>
             </article>
           </div>
         </div>
       </section>
 
+      <!-- Compact Pricing -->
       <section id="pricing" class="section-block section-block--surface">
         <div class="container">
           <div class="section-header">
-            <p class="eyebrow">Simple Store Plans</p>
-            <h2 class="section-title">Start free with real branding. Upgrade when volume grows.</h2>
-            <p class="section-lead">Even the Free plan includes your company logo, brand colour, and full WhatsApp PDF sharing.</p>
+            <p class="eyebrow">Store Plans</p>
+            <h2 class="section-title">Start free with your logo. Upgrade when volume grows.</h2>
           </div>
+
           <div class="pricing-grid">
             <article class="ledger-card">
               <span class="eyebrow">Free Starter</span>
               <p class="price-figure tnum">0.00 USD</p>
-              <p class="card-copy">Full offline workflow to prove ZimQuote on your first five client jobs.</p>
               <ul class="check-list">
-                <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M20 6 9 17l-5-5" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Up to <strong>2 active businesses</strong> on one device</span></li>
-                <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M20 6 9 17l-5-5" stroke-linecap="round" stroke-linejoin="round"/></svg><span><strong>5 lifetime shared/exported PDFs</strong> (edits &amp; Quote→Invoice cost 0 extra)</span></li>
-                <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M20 6 9 17l-5-5" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Up to <strong>10 saved catalogue items</strong> per business</span></li>
-                <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M20 6 9 17l-5-5" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Company logo, brand colour &amp; subtle “Created with ZimQuote” footer note</span></li>
+                <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M20 6 9 17l-5-5" stroke-linecap="round" stroke-linejoin="round"/></svg><span><strong>2 active businesses</strong> &amp; 10 catalogue items each</span></li>
+                <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M20 6 9 17l-5-5" stroke-linecap="round" stroke-linejoin="round"/></svg><span><strong>5 lifetime PDFs</strong> (Quote → Invoice uses 0 extra)</span></li>
+                <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M20 6 9 17l-5-5" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Your logo &amp; colour + subtle ZimQuote footer note</span></li>
               </ul>
-              <a class="btn btn--secondary btn--full" href="mailto:support@hakili.co.zw?subject=ZimQuote%20Free%20Early%20Access">Get Launch Notification</a>
+              <a class="btn btn--secondary btn--full" href="mailto:support@hakili.co.zw?subject=ZimQuote%20Free%20Early%20Access">Notify Me</a>
             </article>
 
             <article class="ledger-card ledger-card--featured">
               <span class="eyebrow">ZimQuote Pro · App Store &amp; Google Play</span>
               <p class="price-figure">Unlimited PDFs</p>
-              <p class="card-copy">For busy contractors, suppliers, and founders running multiple trading entities.</p>
               <ul class="check-list">
-                <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M20 6 9 17l-5-5" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Up to <strong>20 active businesses</strong> (archived slots don’t count toward cap)</span></li>
-                <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M20 6 9 17l-5-5" stroke-linecap="round" stroke-linejoin="round"/></svg><span><strong>Unlimited</strong> quotes, invoices &amp; PDF exports</span></li>
-                <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M20 6 9 17l-5-5" stroke-linecap="round" stroke-linejoin="round"/></svg><span><strong>Unlimited</strong> product &amp; service catalogue items</span></li>
-                <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M20 6 9 17l-5-5" stroke-linecap="round" stroke-linejoin="round"/></svg><span><strong>Clean white-label PDFs</strong> with ZimQuote watermark removed</span></li>
+                <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M20 6 9 17l-5-5" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Up to <strong>20 active businesses</strong> &amp; unlimited items</span></li>
+                <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M20 6 9 17l-5-5" stroke-linecap="round" stroke-linejoin="round"/></svg><span><strong>Unlimited</strong> quotes, invoices &amp; WhatsApp PDFs</span></li>
+                <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M20 6 9 17l-5-5" stroke-linecap="round" stroke-linejoin="round"/></svg><span><strong>Clean white-label PDFs</strong> (watermark removed)</span></li>
               </ul>
-              <a class="btn btn--primary btn--full" href="mailto:support@hakili.co.zw?subject=ZimQuote%20Pro%20Early%20Access">Request Pro Early Access</a>
+              <a class="btn btn--primary btn--full" href="mailto:support@hakili.co.zw?subject=ZimQuote%20Pro%20Early%20Access">Request Pro Access</a>
             </article>
           </div>
         </div>
@@ -309,18 +333,18 @@
               <img class="brand-lockup__icon" src="/assets/zimquote-icon.svg" alt="ZimQuote logo" width="32" height="32" />
               <span class="brand-lockup__name">ZimQuote</span>
             </a>
-            <p class="card-copy">Offline-first quoting and invoicing for small businesses in Zimbabwe. Specimen names and numbers shown on this page (Mafohla Solar &amp; Electrical, Tatenda Moyo) are illustrative examples.</p>
+            <p class="card-copy">Quote → Branded PDF → WhatsApp → Paid. Sample specimen (Mafohla Solar &amp; Tatenda Moyo) is illustrative.</p>
           </div>
           <nav class="site-footer__links" aria-label="Footer">
-            <a class="site-footer__link" href="#workflow">How It Works</a>
+            <a class="site-footer__link" href="#demo">Walkthrough</a>
             <a class="site-footer__link" href="#pricing">Pricing</a>
-            <a class="site-footer__link" href="/privacy">Privacy Policy</a>
-            <a class="site-footer__link" href="/terms">Terms of Use</a>
+            <a class="site-footer__link" href="/privacy">Privacy</a>
+            <a class="site-footer__link" href="/terms">Terms</a>
             <a class="site-footer__link" href="mailto:support@hakili.co.zw">support@hakili.co.zw</a>
           </nav>
         </div>
         <div class="site-footer__bottom">
-          <span>© 2026 ZimQuote (co.zw.hakili.zimquote). All rights reserved.</span>
+          <span>© 2026 ZimQuote (co.zw.hakili.zimquote).</span>
           <span>Built by <a href="https://hakili.co.zw" rel="noopener">hakili.co.zw</a></span>
         </div>
       </div>
@@ -331,8 +355,8 @@
     <aside id="mobile-nav-sheet" class="ios-sheet" data-open="false" aria-hidden="true" aria-label="Navigation menu">
       <div class="sheet-handle-zone" aria-hidden="true"><span class="sheet-pill"></span></div>
       <div class="sheet-stack">
-        <a class="btn btn--secondary btn--full" href="#workflow">How It Works</a>
-        <a class="btn btn--secondary btn--full" href="#capabilities">Capabilities</a>
+        <a class="btn btn--secondary btn--full" href="#demo">12s Walkthrough</a>
+        <a class="btn btn--secondary btn--full" href="#why">Built For</a>
         <a class="btn btn--secondary btn--full" href="#pricing">Pricing</a>
         <a class="btn btn--secondary btn--full" href="/privacy">Privacy Policy</a>
         <a class="btn btn--secondary btn--full" href="/terms">Terms of Use</a>
@@ -343,11 +367,11 @@
 
     <aside id="whatsapp-sheet" class="ios-sheet tnum" data-open="false" aria-hidden="true" aria-label="WhatsApp PDF share preview">
       <div class="sheet-handle-zone" aria-hidden="true"><span class="sheet-pill"></span></div>
-      <p class="eyebrow">Native Share Sheet Preview</p>
+      <p class="eyebrow">Native Share Preview</p>
       <h3 class="card-title">Ready to send on WhatsApp</h3>
       <div class="whatsapp-bubble">
         <p class="whatsapp-bubble__file" id="wa-file-name">QT-0014_Mafohla_Solar.pdf</p>
-        <p class="card-copy">Hi Tatenda, please find attached <strong id="wa-doc-kind">Quote QT-0014</strong> for <strong id="wa-total">1,122.50 USD</strong>.</p>
+        <p class="card-copy">Hi Tatenda, attached is <strong id="wa-doc-kind">Quote QT-0014</strong> for <strong id="wa-total">1,122.50 USD</strong>.</p>
         <p class="whatsapp-bubble__rail" id="wa-rail">EcoCash Merchant 0771 234 567 · CBZ Nostro USD</p>
       </div>
       <button type="button" class="btn btn--primary btn--full" data-close-sheet>Done</button>
