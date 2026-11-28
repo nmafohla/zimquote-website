@@ -14,17 +14,17 @@ const DEMO_STEPS = [
   {
     src: '/assets/video/step1_offline.mp4',
     poster: '/assets/video/step1_00.png',
-    caption: 'Step 1/3 · Offline SQLite setup & draft (0 KB data)',
+    caption: 'Step 1/3 · Business & EcoCash details saved once (works offline)',
   },
   {
     src: '/assets/video/step2_currency.mp4',
     poster: '/assets/video/step2_00.png',
-    caption: 'Step 2/3 · USD / ZiG & 15% VAT calculated in cents',
+    caption: 'Step 2/3 · Price in USD or ZiG with instant totals',
   },
   {
     src: '/assets/video/step3_whatsapp.mp4',
     poster: '/assets/video/step3_00.png',
-    caption: 'Step 3/3 · A4 PDF with EcoCash/QR sent to WhatsApp',
+    caption: 'Step 3/3 · Tap Share PDF → WhatsApp → Mark Paid',
   },
 ];
 
@@ -50,7 +50,12 @@ function renderSpecimen() {
 
   setField('spec-doc-type', isInvoice ? 'INVOICE' : 'QUOTE');
   setField('spec-doc-num', isInvoice ? 'INV-0014' : 'QT-0014');
-  setField('spec-lineage-note', isInvoice ? 'Converted from QT-0014 (0 credits)' : 'Offline SQLite · 142 KB A4 PDF');
+  setField(
+    'spec-lineage-note',
+    isInvoice
+      ? 'Converted from Quote QT-0014 in 1 tap'
+      : 'Ready to send on WhatsApp · Works offline',
+  );
 
   const statusEl = document.getElementById('spec-status');
   if (statusEl) {
