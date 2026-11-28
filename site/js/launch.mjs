@@ -48,8 +48,15 @@ const KEY = "zimquote-early-access";
 
 function classify(value) {
   const trimmed = value.trim();
-  if (/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(trimmed)) return true;
+  if (/^[^\s@<>"'&]+@[^\s@<>"'&]+\.[^\s@<>"'&]+$/.test(trimmed)) return true;
   return /^(\+263|263|0)7\d{8}$/.test(trimmed.replace(/[\s()-]/g, ""));
+}
+
+function el(tag, className, text) {
+  const node = document.createElement(tag);
+  if (className) node.className = className;
+  if (text !== undefined) node.textContent = text;
+  return node;
 }
 
 function sheetHtml(currency, totals, lines, rail) {
@@ -59,10 +66,10 @@ function sheetHtml(currency, totals, lines, rail) {
     .join("");
   const discount = totals.discountCents ? `<div class="row"><span>Trade discount</span><span class="tnum">−${formatAmount(totals.discountCents)}</span></div>` : "";
   const delivery = totals.deliveryCents ? `<div class="row"><span>Delivery · untaxed</span><span class="tnum">${formatAmount(totals.deliveryCents)}</span></div>` : "";
-  return `<div class="sheet-pad"><div class="sheet-head"><div><p class="biz">Mafohla Electrical</p><p class="tnum">QT-0014 · Tatenda Moyo</p></div><span class="ready">Ready to pay</span></div><p class="tiny tnum" style="color:var(--muted);font-weight:500">28/11/2026 · Specimen</p></div>
+  return `<div class="sheet-pad"><div class="sheet-head"><div><p class="biz">Mafohla Electrical</p><p class="tnum">QT-0014 · Tatenda Moyo</p></div><span class="ready">Ready to pay</span></div><p class="tiny tnum eyebrow-muted">28/11/2026 · Specimen</p></div>
     <ul class="lines">${rows}</ul>
     <div class="totals"><div class="row"><span>Subtotal</span><span class="tnum">${formatAmount(totals.subtotalCents)}</span></div>${discount}<div class="row"><span>${vatLabel}</span><span class="tnum">${formatAmount(totals.vatCents)}</span></div>${delivery}</div>
-    <div class="total-bar"><div class="sheet-head"><span class="tiny" style="color:var(--primary)">TOTAL DUE</span><strong class="tnum">${formatMoney(totals.totalCents, currency)}</strong></div><p>${rail}</p></div>`;
+    <div class="total-bar"><div class="sheet-head"><span class="tiny eyebrow-primary">TOTAL DUE</span><strong class="tnum">${formatMoney(totals.totalCents, currency)}</strong></div><p>${rail}</p></div>`;
 }
 
 function setupPhone() {
@@ -146,7 +153,7 @@ function setupLab() {
     if (!button) return;
     if (button.dataset.currency) state.currency = button.dataset.currency;
     if (button.dataset.vat) state.vat = button.dataset.vat;
-    if (button.dataset.discount !== undefined && button.hasAttribute("data-discount")) state.discount = !state.discount;
+    if (button.hasAttribute("data-discount")) state.discount = !state.discount;
     if (button.hasAttribute("data-delivery")) state.delivery = !state.delivery;
     if (button.dataset.bump) {
       const [id, delta] = button.dataset.bump.split(":");
@@ -175,7 +182,8 @@ function shareHref() {
 function loadSignup() {
   try {
     const parsed = JSON.parse(localStorage.getItem(KEY) || "");
-    if (!parsed.contact || !parsed.trade) return null;
+    if (typeof parsed.contact !== "string" || !classify(parsed.contact)) return null;
+    if (typeof parsed.trade !== "string" || !TRADES.includes(parsed.trade)) return null;
     return parsed;
   } catch {
     return null;
@@ -183,12 +191,39 @@ function loadSignup() {
 }
 
 function renderSaved(form, signup) {
-  form.innerHTML = `<div class="saved"><p class="tiny good">SAVED ON THIS DEVICE</p><h3>Confirm so we can actually reach you.</h3><p class="muted"><span class="tnum">${signup.contact}</span> · ${signup.trade}. This page keeps the request here — the email is what sends it.</p><div class="chips">${TRADES.map((trade) => `<button type="button" class="chip" data-trade="${trade}" aria-pressed="${trade === signup.trade}">${trade}</button>`).join("")}</div><div class="actions"><a class="btn btn-primary" href="${mailto(signup)}">Confirm via email</a><a class="btn btn-primary" style="background:var(--paid)" href="${shareHref()}" target="_blank" rel="noopener noreferrer">Share on WhatsApp</a></div></div>`;
-  form.querySelectorAll("[data-trade]").forEach((button) => button.addEventListener("click", () => {
-    const next = { ...signup, trade: button.dataset.trade };
-    localStorage.setItem(KEY, JSON.stringify(next));
-    document.querySelectorAll("[data-waitlist]").forEach((node) => renderSaved(node, next));
-  }));
+  const box = el("div", "saved");
+  const handle = el("div", "sheet-handle");
+  handle.setAttribute("aria-hidden", "true");
+  const eyebrow = el("p", "tiny good", "SAVED ON THIS DEVICE");
+  const heading = el("h3", "", "Confirm so we can actually reach you.");
+  const summary = el("p", "muted");
+  const contactSpan = el("span", "tnum", signup.contact);
+  summary.append(contactSpan, ` · ${signup.trade}. This page keeps the request here — the email is what sends it.`);
+
+  const chips = el("div", "chips");
+  TRADES.forEach((trade) => {
+    const btn = el("button", "chip", trade);
+    btn.type = "button";
+    btn.setAttribute("aria-pressed", trade === signup.trade ? "true" : "false");
+    btn.addEventListener("click", () => {
+      const next = { ...signup, trade };
+      localStorage.setItem(KEY, JSON.stringify(next));
+      document.querySelectorAll("[data-waitlist]").forEach((node) => renderSaved(node, next));
+    });
+    chips.appendChild(btn);
+  });
+
+  const actions = el("div", "actions");
+  const mailLink = el("a", "btn btn-primary", "Confirm via email");
+  mailLink.href = mailto(signup);
+  const waLink = el("a", "btn btn-paid", "Share on WhatsApp");
+  waLink.href = shareHref();
+  waLink.target = "_blank";
+  waLink.rel = "noopener noreferrer";
+  actions.append(mailLink, waLink);
+
+  box.append(handle, eyebrow, heading, summary, chips, actions);
+  form.replaceChildren(box);
 }
 
 function setupWaitlist() {
@@ -205,8 +240,14 @@ function setupWaitlist() {
     if (!classify(input.value)) {
       alert.hidden = false;
       alert.textContent = "Enter a valid email, or a Zimbabwe mobile such as +263 77 123 4567.";
+      input.setAttribute("aria-invalid", "true");
+      if (alert.id) input.setAttribute("aria-describedby", alert.id);
+      input.focus();
       return;
     }
+    input.removeAttribute("aria-invalid");
+    input.removeAttribute("aria-describedby");
+    alert.hidden = true;
     const signup = { contact: input.value.trim(), trade: TRADES[0], savedAt: new Date().toISOString() };
     localStorage.setItem(KEY, JSON.stringify(signup));
     forms.forEach((node) => renderSaved(node, signup));

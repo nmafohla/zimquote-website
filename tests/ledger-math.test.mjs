@@ -78,8 +78,9 @@ test('validation errors and negative formatMoney values are handled cleanly', ()
 });
 
 test('CSS component rules use tokens rather than hard-coded hex values', async () => {
-  for (const cssFile of ['layout.css', 'controls.css', 'specimen.css', 'video-showcase.css']) {
-    const css = await fs.readFile(path.join(SITE_DIR, 'css', cssFile), 'utf8');
+  for (const cssFile of ['layout.css', 'controls.css', 'specimen.css', 'video-showcase.css', 'launch.css']) {
+    const raw = await fs.readFile(path.join(SITE_DIR, 'css', cssFile), 'utf8');
+    const css = cssFile === 'launch.css' ? raw.replace(/:root\s*\{[^}]*\}/s, '') : raw;
     assert.equal(/#[0-9a-fA-F]{3,8}/.test(css), false, `${cssFile} should use CSS custom properties`);
   }
 });
