@@ -1,0 +1,15 @@
+# Dependencies & OS
+node_modules/
+.DS_Store
+Thumbs.db
+
+# Environment files (keep .env.example)
+.env*
+!.env.example
+
+# Build, test & local runtime outputs
+dist/
+build/
+coverage/
+*.log
+.vercel/

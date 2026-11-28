@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" role="img" aria-label="ZimQuote">
+  <rect width="1024" height="1024" rx="224" fill="#1F4E8C" />
+  <!-- Folded A4 corner (top-right) -->
+  <polygon points="691,192 809,310 691,310" fill="#FFFFFF" />
+  <!-- Geometric Z ledger mark -->
+  <polygon
+    points="215,192 655,192 655,346 562,346 809,346 442,676 696,676 543,829 215,829 215,686 562,346 215,346"
+    fill="#FFFFFF"
+  />
+  <!-- Settlement green corner badge + checkmark -->
+  <polygon points="809,563 809,829 543,829" fill="#16A34A" />
+  <polyline
+    points="660,742 702,784 776,704"
+    fill="none"
+    stroke="#FFFFFF"
+    stroke-width="34"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+</svg>

@@ -1,0 +1,13 @@
+{
+  "name": "zimquote-website",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Public product website and legal pages for ZimQuote (zimquote.hakili.online)",
+  "scripts": {
+    "test": "node --test tests/*.test.mjs",
+    "check:lines": "node scripts/check-standards.mjs",
+    "lint": "node scripts/check-standards.mjs",
+    "serve": "node scripts/dev-server.mjs"
+  }
+}
