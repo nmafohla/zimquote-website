@@ -4,8 +4,8 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
     <meta name="theme-color" content="#0b1c30" />
-    <title>ZimQuote — The fastest quote-to-WhatsApp PDF for Zimbabwe</title>
-    <meta name="description" content="Stop sending informal WhatsApp prices. Create a branded USD or ZiG quote PDF and send it on WhatsApp in under two minutes, even offline." />
+    <title>ZimQuote — Offline Quote &amp; Invoice PDF App for Zimbabwe</title>
+    <meta name="description" content="Create branded USD or ZiG quote and invoice PDFs offline. Share on WhatsApp or Email with EcoCash, InnBucks, and Zimbabwean bank details." />
     <link rel="icon" type="image/svg+xml" href="/assets/zimquote-icon.svg" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -17,18 +17,20 @@
       <div class="wrap header-row">
         <a class="brand" href="/"><img src="/assets/zimquote-icon.svg" alt="" width="32" height="32" /> ZimQuote</a>
         <nav class="nav" aria-label="Primary">
-          <a href="#compare">Before &amp; after</a>
+          <a href="#screens">App tour</a>
           <a href="#lab">Try a quote</a>
+          <a href="#walkthrough">Video</a>
           <a href="#pricing">Pricing</a>
         </nav>
         <div class="header-actions">
-          <a class="btn btn-paper" href="#access">Early access</a>
+          <a class="btn btn-paper" href="#access">Join waitlist</a>
           <button type="button" class="menu-btn" aria-expanded="false" aria-controls="mobile-nav">Menu</button>
         </div>
       </div>
       <nav id="mobile-nav" class="mobile-nav" aria-label="Mobile">
-        <a href="#compare">Before &amp; after</a>
+        <a href="#screens">App tour</a>
         <a href="#lab">Try a quote</a>
+        <a href="#walkthrough">Video</a>
         <a href="#pricing">Pricing</a>
       </nav>
     </header>
@@ -36,132 +38,117 @@
       <section class="hero">
         <div class="wrap hero-grid">
           <div>
-            <p class="launch-pill"><span class="dot" aria-hidden="true"></span>Launching soon · iPhone and Android</p>
-            <h1 class="display">The fastest quote-to-WhatsApp PDF ever made.</h1>
-            <p class="lede">Turn any “How much?” into a branded USD or ZiG quote, with your EcoCash and bank details already on the page. Sent in under two minutes — even with no data.</p>
+            <p class="launch-pill"><span class="dot" aria-hidden="true"></span>iPhone &amp; Android · TestFlight &amp; APK Beta</p>
+            <h1 class="display">Turn any “How much?” into a branded quote PDF.</h1>
+            <p class="lede">Price jobs in USD or ZiG offline, attach your EcoCash, InnBucks, or Zimbabwean bank details, and send a crisp A4 PDF on WhatsApp or Email in under two minutes.</p>
             <form class="wait" id="access" action="mailto:support@hakili.co.zw" method="get" novalidate data-waitlist>
               <div class="wait-row">
                 <label class="sr" for="access-contact">Email or +263 WhatsApp number</label>
                 <input id="access-contact" type="text" name="contact" inputmode="email" autocomplete="email" placeholder="Email or +263 number" required />
-                <button class="btn btn-primary" type="submit">Get early access</button>
+                <button class="btn btn-primary" type="submit">Join waitlist</button>
               </div>
               <p class="alert" id="access-alert" role="alert" hidden></p>
-              <p class="note">First 5 shared PDFs free. App Store and Google Play launching soon.</p>
-              <noscript><p class="note">JavaScript is off — <a class="note-link" href="mailto:support@hakili.co.zw?subject=ZimQuote%20early%20access">email support@hakili.co.zw</a> to join early access.</p></noscript>
+              <p class="note">First 5 shared PDFs free. App Store &amp; Google Play launching soon.</p>
+              <noscript><p class="note">JavaScript is off — <a class="note-link" href="mailto:support@hakili.co.zw?subject=ZimQuote%20early%20access">email support@hakili.co.zw</a> to join the waitlist.</p></noscript>
             </form>
+            <div class="store-row" aria-label="Upcoming platforms">
+              <span class="store-badge">iPhone · TestFlight Beta</span>
+              <span class="store-badge">Android · APK Ready</span>
+              <span class="store-badge">100% Offline SQLite</span>
+            </div>
           </div>
           <div class="stage">
-            <div class="phone" data-phone>
-              <div class="phone-top"><span class="tnum">09:41</span><span>Offline</span></div>
-              <div class="phone-body" data-screen="0">
-                <p class="biz">Your business</p>
-                <h3 class="display phone-title">Mafohla Electrical</h3>
-                <div class="field"><span>Phone</span><span class="tnum">+263 77 123 4567</span></div>
-                <div class="field"><span>EcoCash</span><span class="tnum">0771 234 567</span></div>
-                <div class="field"><span>Bank</span><span>CBZ Nostro USD</span></div>
-                <p class="ready ready-inline">Saved on this device</p>
-              </div>
-              <div class="phone-body" data-screen="1" hidden>
-                <p class="biz tnum">QT-0014 · USD · exclusive VAT</p>
-                <p class="phone-client">Tatenda Moyo</p>
-                <div class="field"><span>DB board &amp; breakers</span><span class="tnum">45.00</span></div>
-                <div class="field"><span>Labour, 4 hours</span><span class="tnum">30.00</span></div>
-                <div class="field"><span>Cable &amp; sundries</span><span class="tnum">12.50</span></div>
-                <p class="tnum phone-total">94.88 USD</p>
-              </div>
-              <div class="phone-body" data-screen="2" hidden>
-                <p class="biz">Share sheet</p>
-                <h3 class="display phone-share-title">QT-0014_Tatenda_Moyo.pdf</h3>
-                <p>Branded A4 · <span class="tnum">94.88 USD</span> · EcoCash and bank already on the page.</p>
-                <p class="btn btn-primary btn-block">Send on WhatsApp</p>
-              </div>
+            <div class="phone-shot-frame" data-phone>
+              <img class="phone-shot" data-screen="0" src="/assets/screens/app-pdf.png" alt="ZimQuote PDF Preview showing QT-0001 with Share PDF on WhatsApp, Send via Email, and Convert to Invoice" width="780" height="1688" />
+              <img class="phone-shot" data-screen="1" src="/assets/screens/app-home.png" alt="ZimQuote Home screen showing active business, live RBZ ZiG rate, New Quote, and New Invoice" width="780" height="1688" hidden />
+              <img class="phone-shot" data-screen="2" src="/assets/screens/app-quote.png" alt="ZimQuote Quote Editor with USD or ZiG currency toggle, Walk-in Client, and Add Item" width="780" height="1688" hidden />
             </div>
-            <div class="tabs" role="tablist" aria-label="How ZimQuote works">
-              <button type="button" role="tab" aria-selected="true" data-step="0">1. Save</button>
-              <button type="button" role="tab" aria-selected="false" data-step="1">2. Price</button>
-              <button type="button" role="tab" aria-selected="false" data-step="2">3. WhatsApp</button>
+            <div class="tabs" role="tablist" aria-label="ZimQuote app screens">
+              <button type="button" role="tab" aria-selected="true" data-step="0">1. PDF &amp; Share</button>
+              <button type="button" role="tab" aria-selected="false" data-step="1">2. Home &amp; Rate</button>
+              <button type="button" role="tab" aria-selected="false" data-step="2">3. Quote Editor</button>
             </div>
-            <p class="caption" data-caption>Logo, +263 phone, EcoCash and bank details stay on the phone for every quote after this.</p>
-            <p class="tiny eyebrow-mist">The PDF they actually receive</p>
-            <article class="sheet fold-ink compact" aria-label="QT-0014 specimen quote">
-              <div class="sheet-pad">
-                <div class="sheet-head"><div><p class="biz">Mafohla Electrical</p><p class="tnum">QT-0014 · Tatenda Moyo</p></div><span class="ready">Ready to pay</span></div>
-                <p class="tiny tnum eyebrow-muted">28/11/2026 · Specimen</p>
-              </div>
-              <div class="total-bar">
-                <div class="sheet-head"><span class="tiny eyebrow-primary">TOTAL DUE</span><strong class="tnum">94.88 USD</strong></div>
-                <p class="tiny rail-note">EcoCash 0771 234 567 · CBZ Nostro USD</p>
-              </div>
-            </article>
+            <p class="caption" data-caption>Branded A4 PDF ready to send on WhatsApp or Email, or convert to an invoice in 1 tap.</p>
           </div>
         </div>
       </section>
-      <section class="facts" aria-label="What ZimQuote handles"><ul class="wrap facts-list">
-        <li><p class="tiny eyebrow-primary">OFFLINE FIRST</p><p>Quotes live on the phone. No bundle, no waiting on signal.</p></li>
-        <li><p class="tiny eyebrow-primary">USD OR ZIG</p><p>One currency per document. Totals in integer cents, not floats.</p></li>
-        <li><p class="tiny eyebrow-primary">15% VAT</p><p>None, added, or included. Delivery is never part of the tax.</p></li>
-        <li><p class="tiny eyebrow-primary">WHATSAPP PDF</p><p>A branded A4 with EcoCash, bank, and a document number.</p></li>
+      <section class="facts" aria-label="Core app capabilities"><ul class="wrap facts-list">
+        <li><p class="tiny eyebrow-primary">WHATSAPP &amp; EMAIL</p><p>Share PDF on WhatsApp or open Email with the PDF attached and client prefilled.</p></li>
+        <li><p class="tiny eyebrow-primary">USD OR ZIG</p><p>1 USD = 26.85 ZiG default peg, refreshable online or editable offline in integer cents.</p></li>
+        <li><p class="tiny eyebrow-primary">ZIM PAYMENT RAILS</p><p>EcoCash, InnBucks, 16-bank Zimbabwean dropdown, Payment Links, and QR codes.</p></li>
+        <li><p class="tiny eyebrow-primary">100% OFFLINE</p><p>Local SQLite storage on your phone. No account, no login, no data bundle needed.</p></li>
       </ul></section>
-      <section class="section" id="compare">
+      <section class="section" id="screens">
         <div class="wrap">
-          <p class="kicker">Why businesses switch</p>
-          <h2 class="display">Messy WhatsApp texts cost you the job.</h2>
-          <div class="split mt-lg">
-            <article class="before">
-              <p class="tiny danger">BEFORE · A PRICE TEXT</p>
-              <h3>Easy to misread. Easy to ignore.</h3>
-              <div class="bubble in">how much for the db board and labour</div>
-              <div class="bubble out">labour 30 materials 50 total 80 send ecocash 077…</div>
-              <p class="muted">No business name, no itemised lines, no due date, and you retype the payment details every single time.</p>
-            </article>
-            <article>
-              <p class="tiny good">AFTER · A ZIMQUOTE PDF</p>
-              <div class="wa" data-wa>
-                <div class="wa-head"><span class="avatar" aria-hidden="true">TM</span><span><strong>Tatenda Moyo</strong><br /><span class="tiny eyebrow-mist">WHATSAPP</span></span></div>
-                <div class="wa-body">
-                  <p class="bubble in">how much for the db board and labour</p>
-                  <div class="sent-bubble" data-sent hidden>
-                    <div class="pdf-row"><span class="pdf-mark" aria-hidden="true">PDF</span><span><strong>QT-0014_Tatenda_Moyo.pdf</strong><br /><span class="tiny tnum eyebrow-muted">A4 PDF · 94.88 USD</span></span></div>
-                    <p>EcoCash and bank details are on the PDF.</p>
-                    <p class="tiny tnum good">14:08 · SENT</p>
-                  </div>
-                </div>
-                <div class="wa-dock">
-                  <div class="pdf-row" data-attach>
-                    <span class="pdf-mark" aria-hidden="true">PDF</span>
-                    <span><strong>QT-0014_Tatenda_Moyo.pdf</strong><br /><span class="tiny tnum eyebrow-muted">A4 PDF · 94.88 USD · ready to send</span></span>
-                  </div>
-                  <div class="composer">
-                    <p data-caption-wa>Caption optional</p>
-                    <button type="button" class="send" data-send aria-label="Send PDF on WhatsApp">Send</button>
-                  </div>
-                </div>
-              </div>
-              <article class="sheet mt-md" aria-label="QT-0014 specimen quote">
-                <div class="sheet-pad">
-                  <div class="sheet-head"><div><p class="biz">Mafohla Electrical</p><p class="tnum">QT-0014 · Tatenda Moyo</p></div><span class="ready">Ready to pay</span></div>
-                  <p class="tiny tnum eyebrow-muted">28/11/2026 · Specimen · not a tax invoice</p>
-                </div>
-                <ul class="lines">
-                  <li class="sheet-head"><span>DB board &amp; breakers · ×1</span><span class="tnum">45.00</span></li>
-                  <li class="sheet-head"><span>Labour, 4 hours · ×1</span><span class="tnum">30.00</span></li>
-                  <li class="sheet-head"><span>Cable &amp; sundries · ×1</span><span class="tnum">12.50</span></li>
+          <p class="kicker">Inside the app</p>
+          <h2 class="display">Built for Zimbabwean trades. Every screen has one job.</h2>
+          <div class="feature-rows mt-lg">
+            <article class="feature-row">
+              <div class="feature-copy">
+                <p class="tiny eyebrow-primary">01 · QUOTES, INVOICES &amp; SHARING</p>
+                <h3>Send a branded A4 PDF on WhatsApp or Email in under two minutes.</h3>
+                <p class="muted">Create Quotes (<code>QT-0001</code>) and Invoices (<code>INV-0001</code>) offline, pick a saved client or tap <strong>Walk-in Client</strong>, and send straight to WhatsApp or Email with one tap. Convert any Quote into a numbered Invoice with zero extra credits.</p>
+                <ul class="mini-list">
+                  <li>15% VAT modes: No VAT, +15% Exclusive, or Inclusive</li>
+                  <li>Percentage or fixed discounts + untaxed delivery fee</li>
+                  <li>Editable document numbers, Duplicate, and Mark as Paid</li>
                 </ul>
-                <div class="totals">
-                  <div class="row"><span>Subtotal</span><span class="tnum">87.50</span></div>
-                  <div class="row"><span>Trade discount</span><span class="tnum">−5.00</span></div>
-                  <div class="row"><span>VAT 15%</span><span class="tnum">12.38</span></div>
-                </div>
-                <div class="total-bar"><div class="sheet-head"><span class="tiny eyebrow-primary">TOTAL DUE</span><strong class="tnum">94.88 USD</strong></div><p>EcoCash 0771 234 567 · CBZ Nostro USD</p></div>
-              </article>
-              <p class="muted">The same PDF sits in WhatsApp, ready to send. Clients forward it for approval and pay against a document number.</p>
+              </div>
+              <figure class="shot-card">
+                <img src="/assets/screens/app-pdf.png" alt="ZimQuote PDF Preview with WhatsApp and Email sharing" width="780" height="1688" loading="lazy" />
+              </figure>
+            </article>
+            <article class="feature-row feature-row--reverse">
+              <div class="feature-copy">
+                <p class="tiny eyebrow-primary">02 · ZIMBABWEAN BANKS &amp; MOBILE MONEY</p>
+                <h3>Set up EcoCash, InnBucks, and your bank once.</h3>
+                <p class="muted">Pick your bank from the built-in Zimbabwean banks dropdown (CBZ, Stanbic, CABS, FBC, Nedbank, Steward, ZB, NMB, and more) or add EcoCash, InnBucks, Payment Links, and QR codes. Every PDF prints your payment slip automatically.</p>
+                <ul class="mini-list">
+                  <li>Scope payment channels to USD, ZiG, or Both</li>
+                  <li>Copy payment methods across multiple businesses</li>
+                  <li>Logo upload or clean initials monogram badge in 6 brand colours</li>
+                </ul>
+              </div>
+              <figure class="shot-card">
+                <img src="/assets/screens/app-setup.png" alt="ZimQuote business setup with Zimbabwean bank dropdown and brand colours" width="780" height="1688" loading="lazy" />
+              </figure>
+            </article>
+            <article class="feature-row">
+              <div class="feature-copy">
+                <p class="tiny eyebrow-primary">03 · DOCUMENTS, CATALOGUE &amp; PORTFOLIO</p>
+                <h3>Track what is quoted, sent, paid, or overdue.</h3>
+                <p class="muted">Search by customer or <code>QT-</code>/<code>INV-</code> number, save repeat items with default markup %, and view your Paid vs Unpaid statement and job expenses across businesses by week, month, year, or custom dates.</p>
+                <ul class="mini-list">
+                  <li>Saved catalogue with cost &amp; default markup %</li>
+                  <li>Customers directory with +263 numbers, emails &amp; VAT/TIN</li>
+                  <li>Multi-business portfolio comparison in USD, ZiG, or Combined</li>
+                </ul>
+              </div>
+              <figure class="shot-card">
+                <img src="/assets/screens/app-portfolio.png" alt="ZimQuote Documents list filtering by business and status" width="780" height="1688" loading="lazy" />
+              </figure>
+            </article>
+            <article class="feature-row feature-row--reverse">
+              <div class="feature-copy">
+                <p class="tiny eyebrow-primary">04 · FULL SETTINGS &amp; PRIVACY</p>
+                <h3>Every setting on your phone. No account required.</h3>
+                <p class="muted">Switch businesses, adjust the live or manual RBZ <code>ZiG</code> exchange rate, toggle System / Light / Dark mode, customise your PDF footer &amp; QR label, and restore App Store / Google Play purchases anytime with no login.</p>
+                <ul class="mini-list">
+                  <li>Active business switcher (2 Free, up to 20 Pro)</li>
+                  <li>Custom ZiG / ZWG display label &amp; manual rate override</li>
+                  <li>Restore Purchases tied to your Apple ID or Google Play</li>
+                </ul>
+              </div>
+              <figure class="shot-card">
+                <img src="/assets/screens/app-settings.png" alt="ZimQuote Settings screen with businesses, payment methods, ZiG rate, and Restore Purchases" width="780" height="1688" loading="lazy" />
+              </figure>
             </article>
           </div>
         </div>
       </section>
       <section class="section lab" id="lab">
         <div class="wrap">
-          <p class="kicker">Try the ledger</p>
+          <p class="kicker">Interactive calculator</p>
           <h2 class="display">Price a job the way the app does.</h2>
           <p class="lede muted">Integer cents only. One currency per document. VAT at 15% applies to the subtotal after discount — never to delivery.</p>
           <div class="lab-grid mt-lg" data-lab>
@@ -193,12 +180,12 @@
               </div>
             </div>
             <div>
-              <p class="tiny eyebrow-primary">WHAT LEAVES ON WHATSAPP</p>
+              <p class="tiny eyebrow-primary">WHAT LEAVES ON WHATSAPP OR EMAIL</p>
               <article class="sheet" data-sheet aria-live="polite">
                 <noscript>
                   <div class="sheet-pad"><div class="sheet-head"><div><p class="biz">Mafohla Electrical</p><p class="tnum">QT-0014 · Tatenda Moyo</p></div><span class="ready">Ready to pay</span></div><p class="tiny tnum eyebrow-muted">28/11/2026 · Specimen</p></div>
                   <div class="totals"><div class="row"><span>Subtotal</span><span class="tnum">87.50</span></div><div class="row"><span>Trade discount</span><span class="tnum">−5.00</span></div><div class="row"><span>VAT 15%</span><span class="tnum">12.38</span></div></div>
-                  <div class="total-bar"><div class="sheet-head"><span class="tiny eyebrow-primary">TOTAL DUE</span><strong class="tnum">94.88 USD</strong></div><p>EcoCash 0771 234 567 · CBZ Nostro USD</p></div>
+                  <div class="total-bar"><div class="sheet-head"><span class="tiny eyebrow-primary">TOTAL DUE</span><strong class="tnum">94.88 USD</strong></div><p>EcoCash 0771 234 567 · CBZ Bank USD</p></div>
                 </noscript>
               </article>
               <p class="muted" data-empty hidden>Add at least one line. A blank quote does not get paid.</p>
@@ -208,19 +195,19 @@
       </section>
       <section class="section" id="walkthrough"><div class="wrap job">
         <div>
-          <p class="kicker">Built for the job</p>
-          <h2 class="display">One setup. Every quote after that is faster.</h2>
+          <p class="kicker">See the real app</p>
+          <h2 class="display">From setup to branded PDF in 16 seconds.</h2>
           <figure class="demo-frame mt-md">
-            <video controls playsinline preload="metadata" poster="/assets/video/zimquote-demo.png" aria-label="ZimQuote 10-second walkthrough: save business, price in USD or ZiG, and send PDF on WhatsApp">
+            <video controls playsinline preload="metadata" poster="/assets/video/zimquote-demo.png" aria-label="ZimQuote real app walkthrough: register business, add line item, preview branded A4 PDF">
               <source src="/assets/video/zimquote-demo.mp4" type="video/mp4" />
             </video>
-            <figcaption class="tiny eyebrow-muted">10-second walkthrough · Save once, price in USD or ZiG, send PDF on WhatsApp</figcaption>
+            <figcaption class="tiny eyebrow-muted">Recorded directly in the ZimQuote app · Setup → Quote → Branded PDF</figcaption>
           </figure>
         </div>
         <ol class="steps">
-          <li><span class="num tnum">01</span><div><h3>Save the business once</h3><p class="muted">Name, logo, colour, +263 phone, EcoCash or bank. Every later PDF already knows who you are.</p></div></li>
-          <li><span class="num tnum">02</span><div><h3>Price the job offline</h3><p class="muted">Catalogue items, a discount, delivery if you charge it. Switch USD or ZiG without opening a spreadsheet.</p></div></li>
-          <li><span class="num tnum">03</span><div><h3>Send the PDF, then mark it paid</h3><p class="muted">Share into the customer’s WhatsApp. When the money lands, one tap moves the job to paid.</p></div></li>
+          <li><span class="num tnum">01</span><div><h3>Save the business once</h3><p class="muted">Name, logo, colour, +263 phone, EcoCash, InnBucks, or Zimbabwean bank. Every later PDF already knows who you are.</p></div></li>
+          <li><span class="num tnum">02</span><div><h3>Price the job offline</h3><p class="muted">Saved catalogue or custom items, discount, untaxed delivery, and 15% VAT in USD or ZiG.</p></div></li>
+          <li><span class="num tnum">03</span><div><h3>Send on WhatsApp or Email</h3><p class="muted">Share the PDF into WhatsApp or open Email with the PDF attached. Convert quotes to invoices and mark paid in 1 tap.</p></div></li>
         </ol>
       </div></section>
       <section class="section pricing-band" id="pricing">
@@ -236,45 +223,45 @@
                 <li><span class="mark" aria-hidden="true">✓</span><span>Up to 2 businesses and 10 saved items each.</span></li>
                 <li><span class="mark" aria-hidden="true">✓</span><span>Your logo and colour, with a small ZimQuote footer.</span></li>
               </ul>
-              <a class="btn btn-line" href="#access">Join early access</a>
+              <a class="btn btn-line" href="#access">Join waitlist</a>
             </article>
             <article class="card pro">
               <p class="tiny eyebrow-mist">ZIMQUOTE PRO</p>
               <p class="display">Unlimited PDFs</p>
               <ul class="checks">
-                <li><span class="mark" aria-hidden="true">✓</span><span>Unlimited quotes, invoices, and WhatsApp PDFs.</span></li>
+                <li><span class="mark" aria-hidden="true">✓</span><span>Unlimited quotes, invoices, WhatsApp &amp; Email PDFs.</span></li>
                 <li><span class="mark" aria-hidden="true">✓</span><span>Up to 20 businesses and an unlimited catalogue.</span></li>
                 <li><span class="mark" aria-hidden="true">✓</span><span>Your brand only — the ZimQuote footer comes off.</span></li>
               </ul>
               <a class="btn btn-paper btn-block" href="#access">Request Pro early access</a>
             </article>
           </div>
-          <p class="muted pricing-footnote">Saving a draft, editing a document, re-sharing it, or turning a quote into an invoice does not use another credit. Store price for Pro is set at launch. Hakili never sees your card or EcoCash PIN.</p>
+          <p class="muted pricing-footnote">Saving a draft, editing a document, re-sharing it, or turning a quote into an invoice does not use another credit. Restore Purchases works via your Apple ID or Google Play — no account required.</p>
         </div>
       </section>
       <section class="section" id="questions"><div class="wrap faq-wrap">
         <h2 class="display">Questions, answered plainly.</h2>
         <div class="faq">
-          <details><summary>Does it work without data? <span aria-hidden="true">+</span></summary><p>Yes. Version 1.0 stores the business, customers, catalogue, quotes, and invoices on the phone. The PDF is created on the device. You only need a connection when you choose to share it.</p></details>
-          <details><summary>Can one quote mix USD and ZiG? <span aria-hidden="true">+</span></summary><p>No. Each document is a single currency, USD or ZiG. That keeps the cents exact and the PDF unambiguous for the person paying.</p></details>
-          <details><summary>Do you keep a copy of my quotes? <span aria-hidden="true">+</span></summary><p>Not in v1.0. Hakili does not run a cloud database of your documents. If you delete the app without a phone backup, the local records go with it. Optional sync, if it ever ships, will be opt-in.</p></details>
-          <details><summary>When is it on the stores? <span aria-hidden="true">+</span></summary><p>Launching soon on the App Store and Google Play. Early access is a small batch of builds. Confirm by email so we know the address is real.</p></details>
-          <details><summary>Does ZimQuote take the EcoCash payment? <span aria-hidden="true">+</span></summary><p>No. It prints your payment instructions and a total. You still receive the money yourself. It is not tax, fiscalisation, or legal advice.</p></details>
+          <details><summary>Does it work without data? <span aria-hidden="true">+</span></summary><p>Yes. ZimQuote stores businesses, customers, catalogue items, quotes, invoices, and job expenses in local SQLite on your phone. The A4 PDF is generated on the device — you only need a connection when you share it.</p></details>
+          <details><summary>Can I send quotes by Email as well as WhatsApp? <span aria-hidden="true">+</span></summary><p>Yes. Every PDF preview has both <strong>Share PDF on WhatsApp</strong> and <strong>Send via Email</strong>, which opens your mail app with the PDF attached and the client’s email prefilled.</p></details>
+          <details><summary>Do I need to create an account to restore Pro? <span aria-hidden="true">+</span></summary><p>No. Subscriptions are tied to your Apple ID or Google Play account. Tap <strong>Restore Purchases</strong> in Settings or on the Pro screen anytime.</p></details>
+          <details><summary>Can one quote mix USD and ZiG? <span aria-hidden="true">+</span></summary><p>No. Each document is a single currency, USD or ZiG, calculated in integer cents so totals and payment instructions stay unambiguous.</p></details>
+          <details><summary>When is it on the App Store and Google Play? <span aria-hidden="true">+</span></summary><p>TestFlight and Android APK beta builds are going out now. Join the waitlist above to get early access.</p></details>
         </div>
       </div></section>
       <section class="close">
         <div class="wrap">
-          <h2 class="display">Be in the first batch.</h2>
-          <p class="lede lede-center">Weekend builds go out in small groups. Tell us how to reach you and the trade you run.</p>
+          <h2 class="display">Join the beta waitlist.</h2>
+          <p class="lede lede-center">Get TestFlight or Android APK early access as we roll out to Zimbabwean trades and small businesses.</p>
           <form class="wait" id="access-end" action="mailto:support@hakili.co.zw" method="get" novalidate data-waitlist>
             <div class="wait-row">
               <label class="sr" for="end-contact">Email or +263 WhatsApp number</label>
               <input id="end-contact" type="text" name="contact" inputmode="email" autocomplete="email" placeholder="Email or +263 number" required />
-              <button class="btn btn-primary" type="submit">Get early access</button>
+              <button class="btn btn-primary" type="submit">Join waitlist</button>
             </div>
             <p class="alert" id="end-alert" role="alert" hidden></p>
-            <p class="note">First 5 shared PDFs free. App Store and Google Play launching soon.</p>
-            <noscript><p class="note">JavaScript is off — <a class="note-link" href="mailto:support@hakili.co.zw?subject=ZimQuote%20early%20access">email support@hakili.co.zw</a> to join early access.</p></noscript>
+            <p class="note">First 5 shared PDFs free. iPhone &amp; Android launching soon.</p>
+            <noscript><p class="note">JavaScript is off — <a class="note-link" href="mailto:support@hakili.co.zw?subject=ZimQuote%20early%20access">email support@hakili.co.zw</a> to join the waitlist.</p></noscript>
           </form>
         </div>
       </section>

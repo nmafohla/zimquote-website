@@ -38,9 +38,9 @@ const VAT_COPY = {
 };
 
 const PHONE = [
-  "Logo, +263 phone, EcoCash and bank details stay on the phone for every quote after this.",
-  "USD or ZiG, integer cents, VAT that never touches delivery. No data bundle required.",
-  "A branded A4 leaves in the share sheet. Mark it paid when the EcoCash lands.",
+  "Branded A4 PDF ready to send on WhatsApp or Email, or convert to an invoice in 1 tap.",
+  "Active business switcher, live RBZ ZiG rate, and 1-tap New Quote or New Invoice.",
+  "Price offline in USD or ZiG with Walk-in Client, saved catalogue items, and 15% VAT.",
 ];
 
 const TRADES = ["Electrician", "Plumber / trades", "Solar installer", "Salon / tailor", "Mechanic", "Retail / supplier"];
