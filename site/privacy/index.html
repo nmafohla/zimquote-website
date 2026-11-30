@@ -12,7 +12,7 @@
       name="description"
       content="Privacy Policy for ZimQuote (co.zw.hakili.zimquote), the offline-first quoting and invoicing app by Hakili."
     />
-    <link rel="icon" type="image/svg+xml" href="/assets/zimquote-icon.svg" />
+    <link rel="icon" type="image/png" href="/assets/brand-icon.png" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
@@ -27,7 +27,7 @@
     <header class="site-header site-header--light">
       <div class="site-header__inner">
         <a class="brand-lockup" href="/">
-          <img class="brand-lockup__icon" src="/assets/zimquote-icon.svg" alt="ZimQuote logo" width="36" height="36" />
+          <img class="brand-lockup__icon" src="/assets/brand-icon.webp" alt="ZimQuote logo" width="36" height="36" />
           <span class="brand-lockup__name">ZimQuote</span>
         </a>
         <a class="btn btn--secondary btn--compact" href="/">Back to ZimQuote</a>
@@ -38,49 +38,83 @@
       <article class="legal-card">
         <p class="eyebrow">Legal &amp; Data Protection</p>
         <h1>Privacy Policy</h1>
-        <p class="legal-meta tnum">Effective Date: 28/11/2026 · App Identifier: co.zw.hakili.zimquote (v1.0)</p>
+        <p class="legal-meta tnum">Effective Date: 29/11/2026 · App Identifier: co.zw.hakili.zimquote (v1.0) · Publisher: Hakili</p>
 
         <p>
-          ZimQuote is built by Hakili to operate <strong>offline-first</strong>. In version 1.0, your business profiles,
-          customer directory, product catalogue, payment instructions, quotes, and invoices are stored locally on your
-          own device in an on-device SQLite database.
+          ZimQuote is developed and published by <strong>Hakili</strong> (<a href="https://hakili.co.zw" rel="noopener">hakili.co.zw</a>)
+          to operate <strong>offline-first</strong>. Your business profiles, customer directory, product catalogue,
+          payment instructions, quotes, and invoices are stored locally on your own device. Hakili does not operate a
+          remote cloud database that collects, reads, or sells your business or customer records.
         </p>
 
         <h2>1. Data Stored Locally on Your Device</h2>
         <ul>
-          <li>Business registration details (name, physical address, +263 phone, optional VAT/TIN, logo, brand colour, and payment instructions).</li>
-          <li>Customer contact records and itemised quote/invoice histories created by you.</li>
-          <li>Generated A4 PDF files, which remain on your device until you choose to export, print, or share them (for example via WhatsApp or email) using your phone’s native share sheet.</li>
+          <li><strong>Business profiles:</strong> legal or trading name, physical address, <code>+263</code> phone number, optional VAT/TIN numbers, company logo image, brand accent colour, and payment instructions (selected Zimbabwean bank details, EcoCash/mobile-money codes, or payment QR links).</li>
+          <li><strong>Customer directory:</strong> client names, phone numbers, email addresses, and billing addresses you enter.</li>
+          <li><strong>Catalogue &amp; documents:</strong> item descriptions, unit prices, USD/ZiG totals, discounts, delivery fees, VAT settings, notes, and itemised quote or invoice histories stored in an on-device SQLite database and local preferences.</li>
+          <li><strong>Generated PDFs:</strong> A4 PDF quotes and invoices are generated on your device and remain local until you choose to export, print, email, or share them.</li>
         </ul>
+
+        <h2>2. Device Permissions &amp; Sharing</h2>
+        <ul>
+          <li><strong>Photo Library / Media Picker:</strong> ZimQuote requests access to your photo library <em>only</em> when you choose to upload a company logo for your quotes and invoices. ZimQuote never scans, indexes, or uploads your photo library.</li>
+          <li><strong>WhatsApp, Email &amp; Native Share Sheet:</strong> When you tap <em>Send via WhatsApp</em>, <em>Send via Email</em>, or <em>Share</em>, your device hands the generated PDF directly to the app you selected. Hakili never intercepts, reads, or stores your messages or emails.</li>
+        </ul>
+
+        <h2>3. Optional Online Exchange Rate Refresh</h2>
         <p>
-          In ZimQuote v1.0, Hakili does not run a remote cloud database that receives or reads your quotes, invoices,
-          or customer records. Because data is stored locally, uninstalling the app or resetting your device without a
-          device-level backup will permanently remove your local records.
+          ZimQuote works completely offline. Only when you explicitly tap <strong>Refresh official rate</strong> while
+          connected to the internet does the app make a single unauthenticated request to a public currency-rate endpoint
+          (<code>open.er-api.com</code>) to fetch the latest <code>USD</code>/<code>ZWG</code> (ZiG) rate. No business,
+          customer, or document information is transmitted with this request.
         </p>
 
-        <h2>2. Subscriptions &amp; Store Billing</h2>
+        <h2>4. Subscriptions, Payments &amp; Restore Purchases</h2>
         <p>
           ZimQuote Pro upgrades are processed directly by <strong>Apple App Store (StoreKit)</strong> on iOS and
-          <strong>Google Play Billing</strong> on Android. Hakili never receives or stores your payment card numbers,
-          EcoCash PINs, or mobile-money credentials.
+          <strong>Google Play Billing</strong> on Android. You can restore an active subscription on another device
+          signed into the same Apple ID or Google account without creating a Hakili account. Hakili never receives or
+          stores your payment card numbers, Apple/Google billing credentials, EcoCash PINs, or mobile-money credentials.
         </p>
 
-        <h2>3. Support Enquiries &amp; Website Visits</h2>
+        <h2>5. Analytics, Advertising &amp; Tracking</h2>
         <p>
-          This public website (<code>zimquote.hakili.online</code>) uses no third-party advertising trackers or analytics cookies.
-          If you email us via <a href="mailto:support@hakili.co.zw">support@hakili.co.zw</a>, we use your email address
-          and message solely to reply to your support request or notify you about ZimQuote releases.
+          ZimQuote contains <strong>no third-party advertising SDKs</strong>, <strong>no behavioural analytics</strong>,
+          and <strong>no cross-app tracking</strong> (we do not collect IDFA or Android Advertising IDs). This public
+          website (<code>zimquote.co.zw</code>) uses no advertising trackers or analytics cookies.
         </p>
 
-        <h2>4. Future Optional Cloud Sync</h2>
+        <h2>6. Support Enquiries &amp; Early Access</h2>
         <p>
-          If optional cloud backup or multi-device synchronisation is introduced in a future version, it will be opt-in
+          If you email us at <a href="mailto:support@hakili.co.zw">support@hakili.co.zw</a>, we use your email address
+          and message solely to reply to your support request or notify you about ZimQuote updates you asked to receive.
+          We never sell or share your email address with third parties.
+        </p>
+
+        <h2>7. Data Retention &amp; Deletion</h2>
+        <p>
+          Because all business, customer, and document data lives locally on your device, you are in full control of
+          retention and deletion. You can edit or delete individual records inside ZimQuote at any time, or remove all
+          local app data by uninstalling ZimQuote from your device. Uninstalling without an OS-level backup (iCloud
+          Backup or Google Backup) permanently removes your local records.
+        </p>
+
+        <h2>8. Children’s Privacy</h2>
+        <p>
+          ZimQuote is a commercial invoicing and quoting tool intended for business use and is not directed at children
+          under 13 (or the applicable age of digital consent in your jurisdiction).
+        </p>
+
+        <h2>9. Changes to This Policy</h2>
+        <p>
+          If optional cloud backup or multi-device sync is introduced in a future release, it will be strictly opt-in
           and accompanied by an updated Privacy Policy before any data leaves your device.
         </p>
 
-        <h2>5. Contact</h2>
+        <h2>10. Contact</h2>
         <p>
-          Questions regarding privacy can be sent to <a href="mailto:support@hakili.co.zw">support@hakili.co.zw</a>.
+          Questions, data requests, or privacy concerns can be sent to
+          <a href="mailto:support@hakili.co.zw">support@hakili.co.zw</a>.
         </p>
       </article>
     </main>

@@ -47,7 +47,7 @@ function setupWaitlistFlow(openSheet) {
 
     if (waBtn) {
       const shareText =
-        'Check out ZimQuote — turn WhatsApp price requests into branded USD/ZiG quote & invoice PDFs in under 2 minutes: https://zimquote.hakili.online';
+        'Check out ZimQuote — turn WhatsApp price requests into branded USD/ZiG quote & invoice PDFs in under 2 minutes: https://zimquote.co.zw';
       waBtn.setAttribute('href', `https://wa.me/?text=${encodeURIComponent(shareText)}`);
     }
   }

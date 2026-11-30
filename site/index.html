@@ -3,19 +3,21 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-    <meta name="theme-color" content="#0b1c30" />
+    <meta name="theme-color" content="#0d1829" />
     <title>ZimQuote — Offline Quote &amp; Invoice PDF App for Zimbabwe</title>
     <meta name="description" content="Create branded USD or ZiG quote and invoice PDFs offline. Share on WhatsApp or Email with EcoCash, InnBucks, and Zimbabwean bank details." />
-    <link rel="icon" type="image/svg+xml" href="/assets/zimquote-icon.svg" />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="icon" href="/favicon.ico" sizes="any" />
+    <link rel="icon" type="image/png" href="/assets/brand-icon.png" />
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png" />
+    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+    <link rel="preload" as="image" href="/assets/screens/app-home.webp" />
     <link rel="stylesheet" href="/css/launch.css" />
   </head>
   <body>
     <header class="header">
       <div class="wrap header-row">
-        <a class="brand" href="/"><img src="/assets/zimquote-icon.svg" alt="" width="32" height="32" /> ZimQuote</a>
+        <a class="brand" href="/"><img src="/assets/brand-icon.webp" alt="" width="32" height="32" /> ZimQuote</a>
         <nav class="nav" aria-label="Primary">
           <a href="#screens">App tour</a>
           <a href="#lab">Try a quote</a>
@@ -38,10 +40,10 @@
       <section class="hero">
         <div class="wrap hero-grid">
           <div>
-            <p class="launch-pill"><span class="dot" aria-hidden="true"></span>iPhone &amp; Android · TestFlight &amp; APK Beta</p>
+            <p class="launch-pill"><span class="dot" aria-hidden="true"></span>iPhone TestFlight Beta &amp; Android Waitlist</p>
             <h1 class="display">Turn any “How much?” into a branded quote PDF.</h1>
             <p class="lede">Price jobs in USD or ZiG offline, attach your EcoCash, InnBucks, or Zimbabwean bank details, and send a crisp A4 PDF on WhatsApp or Email in under two minutes.</p>
-            <form class="wait" id="access" action="mailto:support@hakili.co.zw" method="get" novalidate data-waitlist>
+            <form class="wait" id="access" action="/api/waitlist.php" method="post" novalidate data-waitlist>
               <div class="wait-row">
                 <label class="sr" for="access-contact">Email or +263 WhatsApp number</label>
                 <input id="access-contact" type="text" name="contact" inputmode="email" autocomplete="email" placeholder="Email or +263 number" required />
@@ -49,26 +51,26 @@
               </div>
               <p class="alert" id="access-alert" role="alert" hidden></p>
               <p class="note">First 5 shared PDFs free. App Store &amp; Google Play launching soon.</p>
-              <noscript><p class="note">JavaScript is off — <a class="note-link" href="mailto:support@hakili.co.zw?subject=ZimQuote%20early%20access">email support@hakili.co.zw</a> to join the waitlist.</p></noscript>
+              <noscript><p class="note">JavaScript is off — <a class="note-link" href="mailto:support@zimquote.co.zw?subject=ZimQuote%20early%20access">email support@zimquote.co.zw</a> to join the waitlist.</p></noscript>
             </form>
-            <div class="store-row" aria-label="Upcoming platforms">
-              <span class="store-badge">iPhone · TestFlight Beta</span>
-              <span class="store-badge">Android · APK Ready</span>
+            <div class="store-row" aria-label="Platforms">
+              <a class="store-badge" href="https://testflight.apple.com/join/yTRmaTv4" target="_blank" rel="noopener noreferrer">Download on iPhone (TestFlight) ↗</a>
+              <span class="store-badge">Android · Google Play Waitlist</span>
               <span class="store-badge">100% Offline SQLite</span>
             </div>
           </div>
           <div class="stage">
             <div class="phone-shot-frame" data-phone>
-              <img class="phone-shot" data-screen="0" src="/assets/screens/app-pdf.png" alt="ZimQuote PDF Preview showing QT-0001 with Share PDF on WhatsApp, Send via Email, and Convert to Invoice" width="780" height="1688" />
-              <img class="phone-shot" data-screen="1" src="/assets/screens/app-home.png" alt="ZimQuote Home screen showing active business, live RBZ ZiG rate, New Quote, and New Invoice" width="780" height="1688" hidden />
-              <img class="phone-shot" data-screen="2" src="/assets/screens/app-quote.png" alt="ZimQuote Quote Editor with USD or ZiG currency toggle, Walk-in Client, and Add Item" width="780" height="1688" hidden />
+              <img class="phone-shot" data-screen="0" src="/assets/screens/app-home.webp" alt="ZimQuote Home screen showing active business, live RBZ ZiG rate, New Quote, and New Invoice" width="520" height="1125" fetchpriority="high" decoding="async" />
+              <img class="phone-shot" data-screen="1" src="/assets/screens/app-quote.webp" alt="ZimQuote Quote Editor with USD or ZiG currency toggle, Walk-in Client, and Add Item" width="520" height="1125" loading="eager" decoding="async" hidden />
+              <img class="phone-shot" data-screen="2" src="/assets/screens/app-portfolio.webp" alt="ZimQuote Documents list filtering by business and status" width="520" height="1125" loading="eager" decoding="async" hidden />
             </div>
             <div class="tabs" role="tablist" aria-label="ZimQuote app screens">
-              <button type="button" role="tab" aria-selected="true" data-step="0">1. PDF &amp; Share</button>
-              <button type="button" role="tab" aria-selected="false" data-step="1">2. Home &amp; Rate</button>
-              <button type="button" role="tab" aria-selected="false" data-step="2">3. Quote Editor</button>
+              <button type="button" role="tab" aria-selected="true" data-step="0">1. Home &amp; Rate</button>
+              <button type="button" role="tab" aria-selected="false" data-step="1">2. Quote Editor</button>
+              <button type="button" role="tab" aria-selected="false" data-step="2">3. Documents</button>
             </div>
-            <p class="caption" data-caption>Branded A4 PDF ready to send on WhatsApp or Email, or convert to an invoice in 1 tap.</p>
+            <p class="caption" data-caption>Active business switcher, live RBZ ZiG rate, and 1-tap New Quote or New Invoice.</p>
           </div>
         </div>
       </section>
@@ -95,7 +97,7 @@
                 </ul>
               </div>
               <figure class="shot-card">
-                <img src="/assets/screens/app-pdf.png" alt="ZimQuote PDF Preview with WhatsApp and Email sharing" width="780" height="1688" loading="lazy" />
+                <img src="/assets/screens/app-quote.webp" alt="ZimQuote Quote Editor with USD or ZiG currency toggle, Walk-in Client, and Add Item" width="520" height="1125" decoding="async" />
               </figure>
             </article>
             <article class="feature-row feature-row--reverse">
@@ -110,7 +112,7 @@
                 </ul>
               </div>
               <figure class="shot-card">
-                <img src="/assets/screens/app-setup.png" alt="ZimQuote business setup with Zimbabwean bank dropdown and brand colours" width="780" height="1688" loading="lazy" />
+                <img src="/assets/screens/app-setup.webp" alt="ZimQuote business setup with Zimbabwean bank dropdown and brand colours" width="520" height="1125" decoding="async" />
               </figure>
             </article>
             <article class="feature-row">
@@ -125,7 +127,7 @@
                 </ul>
               </div>
               <figure class="shot-card">
-                <img src="/assets/screens/app-portfolio.png" alt="ZimQuote Documents list filtering by business and status" width="780" height="1688" loading="lazy" />
+                <img src="/assets/screens/app-portfolio.webp" alt="ZimQuote Documents list filtering by business and status" width="520" height="1125" decoding="async" />
               </figure>
             </article>
             <article class="feature-row feature-row--reverse">
@@ -140,7 +142,7 @@
                 </ul>
               </div>
               <figure class="shot-card">
-                <img src="/assets/screens/app-settings.png" alt="ZimQuote Settings screen with businesses, payment methods, ZiG rate, and Restore Purchases" width="780" height="1688" loading="lazy" />
+                <img src="/assets/screens/app-settings.webp" alt="ZimQuote Settings screen with businesses, payment methods, ZiG rate, and Restore Purchases" width="520" height="1125" decoding="async" />
               </figure>
             </article>
           </div>
@@ -183,7 +185,7 @@
               <p class="tiny eyebrow-primary">WHAT LEAVES ON WHATSAPP OR EMAIL</p>
               <article class="sheet" data-sheet aria-live="polite">
                 <noscript>
-                  <div class="sheet-pad"><div class="sheet-head"><div><p class="biz">Mafohla Electrical</p><p class="tnum">QT-0014 · Tatenda Moyo</p></div><span class="ready">Ready to pay</span></div><p class="tiny tnum eyebrow-muted">28/11/2026 · Specimen</p></div>
+                  <div class="sheet-pad"><div class="sheet-head"><div><p class="biz">Moyo</p><p class="tnum">QT-0014 · Tatenda Moyo</p></div><span class="ready">Ready to pay</span></div><p class="tiny tnum eyebrow-muted">28/11/2026 · Specimen</p></div>
                   <div class="totals"><div class="row"><span>Subtotal</span><span class="tnum">87.50</span></div><div class="row"><span>Trade discount</span><span class="tnum">−5.00</span></div><div class="row"><span>VAT 15%</span><span class="tnum">12.38</span></div></div>
                   <div class="total-bar"><div class="sheet-head"><span class="tiny eyebrow-primary">TOTAL DUE</span><strong class="tnum">94.88 USD</strong></div><p>EcoCash 0771 234 567 · CBZ Bank USD</p></div>
                 </noscript>
@@ -198,7 +200,7 @@
           <p class="kicker">See the real app</p>
           <h2 class="display">From setup to branded PDF in 16 seconds.</h2>
           <figure class="demo-frame mt-md">
-            <video controls playsinline preload="metadata" poster="/assets/video/zimquote-demo.png" aria-label="ZimQuote real app walkthrough: register business, add line item, preview branded A4 PDF">
+            <video controls playsinline preload="none" poster="/assets/video/zimquote-demo.webp" aria-label="ZimQuote real app walkthrough: register business, add line item, preview branded A4 PDF">
               <source src="/assets/video/zimquote-demo.mp4" type="video/mp4" />
             </video>
             <figcaption class="tiny eyebrow-muted">Recorded directly in the ZimQuote app · Setup → Quote → Branded PDF</figcaption>
@@ -253,7 +255,7 @@
         <div class="wrap">
           <h2 class="display">Join the beta waitlist.</h2>
           <p class="lede lede-center">Get TestFlight or Android APK early access as we roll out to Zimbabwean trades and small businesses.</p>
-          <form class="wait" id="access-end" action="mailto:support@hakili.co.zw" method="get" novalidate data-waitlist>
+          <form class="wait" id="access-end" action="/api/waitlist.php" method="post" novalidate data-waitlist>
             <div class="wait-row">
               <label class="sr" for="end-contact">Email or +263 WhatsApp number</label>
               <input id="end-contact" type="text" name="contact" inputmode="email" autocomplete="email" placeholder="Email or +263 number" required />
@@ -261,14 +263,14 @@
             </div>
             <p class="alert" id="end-alert" role="alert" hidden></p>
             <p class="note">First 5 shared PDFs free. iPhone &amp; Android launching soon.</p>
-            <noscript><p class="note">JavaScript is off — <a class="note-link" href="mailto:support@hakili.co.zw?subject=ZimQuote%20early%20access">email support@hakili.co.zw</a> to join the waitlist.</p></noscript>
+            <noscript><p class="note">JavaScript is off — <a class="note-link" href="mailto:support@zimquote.co.zw?subject=ZimQuote%20early%20access">email support@zimquote.co.zw</a> to join the waitlist.</p></noscript>
           </form>
         </div>
       </section>
     </main>
     <footer class="footer"><div class="wrap footer-row">
       <p>© 2026 ZimQuote · Built by <a href="https://hakili.co.zw">hakili.co.zw</a></p>
-      <nav aria-label="Footer"><a href="/privacy">Privacy</a><a href="/terms">Terms</a><a href="mailto:support@hakili.co.zw">support@hakili.co.zw</a></nav>
+      <nav aria-label="Footer"><a href="/privacy">Privacy</a><a href="/terms">Terms</a><a href="/support">Support</a><a href="mailto:support@zimquote.co.zw">support@zimquote.co.zw</a></nav>
     </div></footer>
     <script type="module" src="/js/launch.mjs"></script>
   </body>

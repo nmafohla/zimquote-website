@@ -85,7 +85,7 @@ await enableSemantics();
 
 // 1. Register Business -> capture setup screen with ZimBankDropdown
 await tapText('Register Your Business', 900);
-await tapAndType('Legal or trading name', 'Mafohla Electrical');
+await tapAndType('Legal or trading name', 'Moyo');
 await tapText('Use clean initials badge', 350);
 await tapAndType('+263 77 123 4567', '+263 77 123 4567');
 await tapText('Bank transfer', 500);
@@ -108,7 +108,7 @@ await tapText('Add to Document', 900);
 await page.screenshot({ path: path.join(OUT_DIR, 'app-quote.png') });
 
 // 4. Preview & Share -> capture PDF + WhatsApp + Email actions
-await tapText('Preview & Share', 1600);
+await tapText('Preview & Share', 5000);
 await page.screenshot({ path: path.join(OUT_DIR, 'app-pdf.png') });
 
 // 5. Go back to Home (top-left back button), open Portfolio & Settings

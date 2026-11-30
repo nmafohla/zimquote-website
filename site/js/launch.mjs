@@ -38,9 +38,9 @@ const VAT_COPY = {
 };
 
 const PHONE = [
-  "Branded A4 PDF ready to send on WhatsApp or Email, or convert to an invoice in 1 tap.",
   "Active business switcher, live RBZ ZiG rate, and 1-tap New Quote or New Invoice.",
   "Price offline in USD or ZiG with Walk-in Client, saved catalogue items, and 15% VAT.",
+  "Track quoted, sent, and paid documents by business and share on WhatsApp or Email.",
 ];
 
 const TRADES = ["Electrician", "Plumber / trades", "Solar installer", "Salon / tailor", "Mechanic", "Retail / supplier"];
@@ -66,7 +66,7 @@ function sheetHtml(currency, totals, lines, rail) {
     .join("");
   const discount = totals.discountCents ? `<div class="row"><span>Trade discount</span><span class="tnum">−${formatAmount(totals.discountCents)}</span></div>` : "";
   const delivery = totals.deliveryCents ? `<div class="row"><span>Delivery · untaxed</span><span class="tnum">${formatAmount(totals.deliveryCents)}</span></div>` : "";
-  return `<div class="sheet-pad"><div class="sheet-head"><div><p class="biz">Mafohla Electrical</p><p class="tnum">QT-0014 · Tatenda Moyo</p></div><span class="ready">Ready to pay</span></div><p class="tiny tnum eyebrow-muted">28/11/2026 · Specimen</p></div>
+  return `<div class="sheet-pad"><div class="sheet-head"><div><p class="biz">Moyo</p><p class="tnum">QT-0014 · Tatenda Moyo</p></div><span class="ready">Ready to pay</span></div><p class="tiny tnum eyebrow-muted">28/11/2026 · Specimen</p></div>
     <ul class="lines">${rows}</ul>
     <div class="totals"><div class="row"><span>Subtotal</span><span class="tnum">${formatAmount(totals.subtotalCents)}</span></div>${discount}<div class="row"><span>${vatLabel}</span><span class="tnum">${formatAmount(totals.vatCents)}</span></div>${delivery}</div>
     <div class="total-bar"><div class="sheet-head"><span class="tiny eyebrow-primary">TOTAL DUE</span><strong class="tnum">${formatMoney(totals.totalCents, currency)}</strong></div><p>${rail}</p></div>`;
@@ -171,12 +171,25 @@ function setupLab() {
 function mailto(signup) {
   const subject = encodeURIComponent("ZimQuote early access");
   const body = encodeURIComponent(`Please add me to the ZimQuote early list.\n\nContact: ${signup.contact}\nTrade: ${signup.trade}\n`);
-  return `mailto:support@hakili.co.zw?subject=${subject}&body=${body}`;
+  return `mailto:support@zimquote.co.zw?subject=${subject}&body=${body}`;
 }
 
 function shareHref() {
-  const text = encodeURIComponent("ZimQuote turns a “How much?” into a branded USD or ZiG quote PDF on WhatsApp — even offline. Early access: https://zimquote.hakili.online");
+  const text = encodeURIComponent("ZimQuote turns a “How much?” into a branded USD or ZiG quote PDF on WhatsApp — even offline. Early access: https://zimquote.co.zw");
   return `https://wa.me/?text=${text}`;
+}
+
+async function postWaitlist(signup) {
+  const res = await fetch("/api/waitlist.php", {
+    method: "POST",
+    headers: { "Content-Type": "application/json" },
+    body: JSON.stringify({ contact: signup.contact, trade: signup.trade }),
+  });
+  const data = await res.json().catch(() => ({}));
+  if (!res.ok || !data.ok) {
+    throw new Error(data.error || "Could not save your request right now.");
+  }
+  return data;
 }
 
 function loadSignup() {
@@ -194,11 +207,11 @@ function renderSaved(form, signup) {
   const box = el("div", "saved");
   const handle = el("div", "sheet-handle");
   handle.setAttribute("aria-hidden", "true");
-  const eyebrow = el("p", "tiny good", "SAVED ON THIS DEVICE");
-  const heading = el("h3", "", "Confirm so we can actually reach you.");
+  const eyebrow = el("p", "tiny good", "YOU'RE ON THE LIST");
+  const heading = el("h3", "", "We have saved your early access request.");
   const summary = el("p", "muted");
   const contactSpan = el("span", "tnum", signup.contact);
-  summary.append(contactSpan, ` · ${signup.trade}. This page keeps the request here — the email is what sends it.`);
+  summary.append(contactSpan, ` · ${signup.trade}. Select your trade below or share ZimQuote with another business.`);
 
   const chips = el("div", "chips");
   TRADES.forEach((trade) => {
@@ -209,18 +222,19 @@ function renderSaved(form, signup) {
       const next = { ...signup, trade };
       localStorage.setItem(KEY, JSON.stringify(next));
       document.querySelectorAll("[data-waitlist]").forEach((node) => renderSaved(node, next));
+      postWaitlist(next).catch(() => {});
     });
     chips.appendChild(btn);
   });
 
   const actions = el("div", "actions");
-  const mailLink = el("a", "btn btn-primary", "Confirm via email");
-  mailLink.href = mailto(signup);
   const waLink = el("a", "btn btn-paid", "Share on WhatsApp");
   waLink.href = shareHref();
   waLink.target = "_blank";
   waLink.rel = "noopener noreferrer";
-  actions.append(mailLink, waLink);
+  const mailLink = el("a", "btn btn-paper", "Email support");
+  mailLink.href = mailto(signup);
+  actions.append(waLink, mailLink);
 
   box.append(handle, eyebrow, heading, summary, chips, actions);
   form.replaceChildren(box);
@@ -233,9 +247,10 @@ function setupWaitlist() {
     forms.forEach((form) => renderSaved(form, existing));
     return;
   }
-  forms.forEach((form) => form.addEventListener("submit", (event) => {
+  forms.forEach((form) => form.addEventListener("submit", async (event) => {
     event.preventDefault();
     const input = form.querySelector("input");
+    const submitBtn = form.querySelector("button[type=submit]");
     const alert = form.querySelector("[role=alert]");
     if (!classify(input.value)) {
       alert.hidden = false;
@@ -249,8 +264,22 @@ function setupWaitlist() {
     input.removeAttribute("aria-describedby");
     alert.hidden = true;
     const signup = { contact: input.value.trim(), trade: TRADES[0], savedAt: new Date().toISOString() };
-    localStorage.setItem(KEY, JSON.stringify(signup));
-    forms.forEach((node) => renderSaved(node, signup));
+    if (submitBtn) {
+      submitBtn.disabled = true;
+      submitBtn.textContent = "Joining...";
+    }
+    try {
+      await postWaitlist(signup);
+      localStorage.setItem(KEY, JSON.stringify(signup));
+      forms.forEach((node) => renderSaved(node, signup));
+    } catch (err) {
+      alert.hidden = false;
+      alert.textContent = err instanceof Error ? err.message : "Could not save your request. Please try again.";
+      if (submitBtn) {
+        submitBtn.disabled = false;
+        submitBtn.textContent = "Join waitlist";
+      }
+    }
   }));
 }
 

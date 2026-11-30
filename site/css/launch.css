@@ -1,17 +1,17 @@
 :root {
   --canvas: #f3f5f8;
   --paper: #fff;
-  --ink: #0b1c30;
-  --slate: #3d5166;
-  --muted: #5c6e82;
-  --mist: #c5d2e0;
-  --line: #d9e1ea;
-  --primary: #1f4e8c;
-  --soft: #e7eef8;
-  --on: #f7fbff;
-  --paid: #127a38;
-  --paid-soft: #e5f6eb;
-  --paid-ink: #0d5a2a;
+  --ink: #0d1829;
+  --slate: #35475e;
+  --muted: #56687d;
+  --mist: #c2cedb;
+  --line: #d8e1ea;
+  --primary: #009739;
+  --soft: #e6f6ec;
+  --on: #f6fbf8;
+  --paid: #009739;
+  --paid-soft: #e6f6ec;
+  --paid-ink: #065f2b;
   --danger: #b42318;
   --danger-soft: #fdeceb;
   --display: "Fraunces", Georgia, serif;
