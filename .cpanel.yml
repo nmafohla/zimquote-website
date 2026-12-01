@@ -1,0 +1,6 @@
+---
+deployment:
+  tasks:
+    - export DEPLOYPATH=/home/hakilico/zimquote.co.zw/
+    - /bin/cp -R site/* $DEPLOYPATH
+    - /bin/cp site/.htaccess $DEPLOYPATH

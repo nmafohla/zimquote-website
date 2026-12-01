@@ -40,7 +40,7 @@
       <section class="hero">
         <div class="wrap hero-grid">
           <div>
-            <p class="launch-pill"><span class="dot" aria-hidden="true"></span>iPhone TestFlight Beta &amp; Android Waitlist</p>
+            <p class="launch-pill"><span class="dot" aria-hidden="true"></span>iPhone TestFlight &amp; Android Google Play Beta</p>
             <h1 class="display">Turn any “How much?” into a branded quote PDF.</h1>
             <p class="lede">Price jobs in USD or ZiG offline, attach your EcoCash, InnBucks, or Zimbabwean bank details, and send a crisp A4 PDF on WhatsApp or Email in under two minutes.</p>
             <form class="wait" id="access" action="/api/waitlist.php" method="post" novalidate data-waitlist>
@@ -55,7 +55,8 @@
             </form>
             <div class="store-row" aria-label="Platforms">
               <a class="store-badge" href="https://testflight.apple.com/join/yTRmaTv4" target="_blank" rel="noopener noreferrer">Download on iPhone (TestFlight) ↗</a>
-              <span class="store-badge">Android · Google Play Waitlist</span>
+              <a class="store-badge" href="https://play.google.com/apps/testing/co.zw.hakili.zimquote" target="_blank" rel="noopener noreferrer">Android · Google Play Beta ↗</a>
+              <a class="store-badge" href="https://play.google.com/store/apps/details?id=co.zw.hakili.zimquote" target="_blank" rel="noopener noreferrer">Google Play Store ↗</a>
               <span class="store-badge">100% Offline SQLite</span>
             </div>
           </div>
@@ -248,21 +249,25 @@
           <details><summary>Can I send quotes by Email as well as WhatsApp? <span aria-hidden="true">+</span></summary><p>Yes. Every PDF preview has both <strong>Share PDF on WhatsApp</strong> and <strong>Send via Email</strong>, which opens your mail app with the PDF attached and the client’s email prefilled.</p></details>
           <details><summary>Do I need to create an account to restore Pro? <span aria-hidden="true">+</span></summary><p>No. Subscriptions are tied to your Apple ID or Google Play account. Tap <strong>Restore Purchases</strong> in Settings or on the Pro screen anytime.</p></details>
           <details><summary>Can one quote mix USD and ZiG? <span aria-hidden="true">+</span></summary><p>No. Each document is a single currency, USD or ZiG, calculated in integer cents so totals and payment instructions stay unambiguous.</p></details>
-          <details><summary>When is it on the App Store and Google Play? <span aria-hidden="true">+</span></summary><p>TestFlight and Android APK beta builds are going out now. Join the waitlist above to get early access.</p></details>
+          <details><summary>When is it on the App Store and Google Play? <span aria-hidden="true">+</span></summary><p>The iPhone beta is <strong>live on TestFlight</strong> — <a href="https://testflight.apple.com/join/yTRmaTv4" target="_blank" rel="noopener noreferrer">join here</a>. On Android, join the <a href="https://play.google.com/apps/testing/co.zw.hakili.zimquote" target="_blank" rel="noopener noreferrer">Google Play beta opt-in</a> or open the <a href="https://play.google.com/store/apps/details?id=co.zw.hakili.zimquote" target="_blank" rel="noopener noreferrer">Google Play Store listing</a> (production release in review).</p></details>
         </div>
       </div></section>
       <section class="close">
         <div class="wrap">
-          <h2 class="display">Join the beta waitlist.</h2>
-          <p class="lede lede-center">Get TestFlight or Android APK early access as we roll out to Zimbabwean trades and small businesses.</p>
-          <form class="wait" id="access-end" action="/api/waitlist.php" method="post" novalidate data-waitlist>
+          <h2 class="display">Get ZimQuote on iPhone &amp; Android.</h2>
+          <p class="lede lede-center">Install the live iPhone TestFlight beta, join the Google Play Android beta, or leave your details for launch updates.</p>
+          <div class="close-cta-row">
+            <a class="btn btn-primary" href="https://testflight.apple.com/join/yTRmaTv4" target="_blank" rel="noopener noreferrer">iPhone · TestFlight</a>
+            <a class="btn btn-paper" href="https://play.google.com/apps/testing/co.zw.hakili.zimquote" target="_blank" rel="noopener noreferrer">Android · Google Play Beta</a>
+          </div>
+          <form class="wait wait--spaced" id="access-end" action="/api/waitlist.php" method="post" novalidate data-waitlist>
             <div class="wait-row">
               <label class="sr" for="end-contact">Email or +263 WhatsApp number</label>
-              <input id="end-contact" type="text" name="contact" inputmode="email" autocomplete="email" placeholder="Email or +263 number" required />
+              <input id="end-contact" type="text" name="contact" inputmode="email" autocomplete="email" placeholder="Email or +263 number for release updates" required />
               <button class="btn btn-primary" type="submit">Join waitlist</button>
             </div>
             <p class="alert" id="end-alert" role="alert" hidden></p>
-            <p class="note">First 5 shared PDFs free. iPhone &amp; Android launching soon.</p>
+            <p class="note">First 5 shared PDFs free. Play Store link: <a class="note-link" href="https://play.google.com/store/apps/details?id=co.zw.hakili.zimquote" target="_blank" rel="noopener noreferrer">Google Play</a>.</p>
             <noscript><p class="note">JavaScript is off — <a class="note-link" href="mailto:support@zimquote.co.zw?subject=ZimQuote%20early%20access">email support@zimquote.co.zw</a> to join the waitlist.</p></noscript>
           </form>
         </div>
@@ -270,7 +275,7 @@
     </main>
     <footer class="footer"><div class="wrap footer-row">
       <p>© 2026 ZimQuote · Built by <a href="https://hakili.co.zw">hakili.co.zw</a></p>
-      <nav aria-label="Footer"><a href="/privacy">Privacy</a><a href="/terms">Terms</a><a href="/support">Support</a><a href="mailto:support@zimquote.co.zw">support@zimquote.co.zw</a></nav>
+      <nav aria-label="Footer"><a href="/privacy">Privacy</a><a href="/terms">Terms</a><a href="/support">Support</a><a href="https://www.instagram.com/zimquote.zw/" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg><span>Instagram</span></a><a href="https://www.facebook.com/people/ZimQuote/61596982056338/" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true" width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg><span>Facebook</span></a><a href="https://wa.me/263718126823" target="_blank" rel="noopener noreferrer">WhatsApp</a><a href="mailto:support@zimquote.co.zw">support@zimquote.co.zw</a></nav>
     </div></footer>
     <script type="module" src="/js/launch.mjs"></script>
   </body>
