@@ -56,7 +56,7 @@ h1, h2, h3 { text-wrap: balance; }
 .mobile-nav { display: none; border-top: 1px solid color-mix(in srgb, var(--mist) 22%, transparent); padding: 0.5rem 1.25rem 1rem; }
 .mobile-nav a { display: flex; align-items: center; min-height: 3rem; color: var(--paper); text-decoration: none; }
 .mobile-nav.open { display: block; animation: springIn 260ms var(--spring) both; }
-.btn { display: inline-flex; align-items: center; justify-content: center; min-height: 3rem; padding: 0 1.15rem; border-radius: 0.65rem; border: 0; text-decoration: none; font-size: 0.875rem; font-weight: 600; transition: transform 120ms var(--spring), background-color 180ms var(--spring), box-shadow 180ms var(--spring); }
+.btn { display: inline-flex; align-items: center; justify-content: center; gap: 0.45rem; min-height: 3rem; padding: 0 1.15rem; border-radius: 0.65rem; border: 0; text-decoration: none; font-size: 0.875rem; font-weight: 600; transition: transform 120ms var(--spring), background-color 180ms var(--spring), box-shadow 180ms var(--spring); }
 .btn:active, .chip:active, .tabs button:active, .seg button:active, .stepper button:active, .toggle:active { transform: scale(0.96); }
 .btn-paper { background: var(--paper); color: var(--ink); }
 .btn-primary { background: var(--primary); color: var(--on); }
@@ -79,7 +79,7 @@ h1, h2, h3 { text-wrap: balance; }
 .note-link { color: var(--paper); }
 .alert { color: var(--danger-soft); font-size: 0.875rem; margin: 0; }
 .store-row { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-top: 1.25rem; }
-.store-badge { font-size: 0.75rem; font-weight: 600; color: var(--mist); padding: 0.4rem 0.75rem; border-radius: 999px; border: 1px solid color-mix(in srgb, var(--mist) 25%, transparent); background: color-mix(in srgb, var(--paper) 6%, transparent); }
+.store-badge { display: inline-flex; align-items: center; gap: 0.38rem; font-size: 0.75rem; font-weight: 600; color: var(--mist); padding: 0.4rem 0.75rem; border-radius: 999px; border: 1px solid color-mix(in srgb, var(--mist) 25%, transparent); background: color-mix(in srgb, var(--paper) 6%, transparent); }
 a.store-badge { text-decoration: none; }
 .saved { background: var(--paper); color: var(--ink); border-radius: 1.25rem; padding: 0.75rem 1.15rem 1.15rem; box-shadow: var(--sheet); animation: springIn 320ms var(--spring) both; }
 .sheet-handle { width: 2.25rem; height: 0.25rem; border-radius: 999px; background: var(--line); margin: 0 auto 0.75rem; }
