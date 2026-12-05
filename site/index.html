@@ -13,6 +13,7 @@
     <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
     <link rel="preload" as="image" href="/assets/screens/app-home.webp" />
     <link rel="stylesheet" href="/css/launch.css" />
+    <link rel="stylesheet" href="/css/feedback.css" />
   </head>
   <body>
     <header class="header">
@@ -276,11 +277,42 @@
           </form>
         </div>
       </section>
+      <section class="section feedback-band" id="feedback">
+        <div class="wrap feedback-grid">
+          <div>
+            <p class="kicker">Win a free Pro promo code</p>
+            <h2 class="display">Share feedback on ZimQuote.</h2>
+            <p class="muted mt-md">Tell us what works well or what we should improve on iPhone or Android. Every valid entry enters our monthly draw for a free Pro promo code.</p>
+            <div class="feedback-rules">
+              <strong>Draw Terms &amp; Conditions:</strong> One entry per person per calendar month. One winner is selected at random and contacted via their provided email or phone on the <strong>2nd day of each month</strong>.
+            </div>
+          </div>
+          <div class="feedback-card">
+            <form class="feedback-form" action="/api/feedback.php" method="post" novalidate data-feedback-form>
+              <div class="sr" aria-hidden="true"><label for="fb-website">Website</label><input id="fb-website" type="text" name="website" tabindex="-1" autocomplete="off" /></div>
+              <div class="feedback-row">
+                <div class="feedback-field"><label for="fb-name">Full name</label><input id="fb-name" type="text" name="name" autocomplete="name" placeholder="Your name" required /></div>
+                <div class="feedback-field"><label for="fb-email">Email address</label><input id="fb-email" type="email" name="email" autocomplete="email" placeholder="you@example.com" required /></div>
+              </div>
+              <div class="feedback-row">
+                <div class="feedback-field"><label for="fb-phone">Phone / WhatsApp (optional)</label><input id="fb-phone" type="tel" name="phone" autocomplete="tel" placeholder="+263 77 123 4567" /></div>
+                <div class="feedback-field"><label for="fb-platform">Platform</label><select id="fb-platform" name="platform" required><option value="">Select iOS or Android</option><option value="android">Android</option><option value="ios">iOS</option></select></div>
+              </div>
+              <div class="feedback-field"><label for="fb-text">Your app feedback</label><textarea id="fb-text" name="feedback" placeholder="What do you like or want improved in ZimQuote?" required></textarea></div>
+              <label class="feedback-terms"><input type="checkbox" name="termsAccepted" required /><span>I accept the draw Terms &amp; Conditions: one entry per person per month; winner contacted on the 2nd day of each month.</span></label>
+              <p class="feedback-status" data-feedback-alert role="status" hidden></p>
+              <button class="btn btn-primary" type="submit">Submit feedback &amp; enter draw</button>
+            </form>
+          </div>
+        </div>
+      </section>
     </main>
     <footer class="footer"><div class="wrap footer-row">
       <p>© 2026 ZimQuote · Built by <a href="https://hakili.co.zw">hakili.co.zw</a></p>
       <nav aria-label="Footer"><a href="/privacy">Privacy</a><a href="/terms">Terms</a><a href="/support">Support</a><a href="https://www.instagram.com/zimquote.zw/" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg><span>Instagram</span></a><a href="https://www.facebook.com/people/ZimQuote/61596982056338/" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true" width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg><span>Facebook</span></a><a href="https://wa.me/263718126823" target="_blank" rel="noopener noreferrer">WhatsApp</a><a href="mailto:support@zimquote.co.zw">support@zimquote.co.zw</a></nav>
     </div></footer>
     <script type="module" src="/js/launch.mjs"></script>
+    <script type="module" src="/js/feedback.mjs"></script>
+      <script src="https://chat.hakili.online/widget.js" data-bot="zimquote" defer></script>
   </body>
 </html>
